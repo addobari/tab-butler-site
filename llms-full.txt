@@ -776,6 +776,55 @@ It saves the tab, meaning the address, so Bring back reopens it. It doesn't down
 
 ---
 
+# Too many job tabs open? How to track your applications
+Source: https://simmer.addobari.com/guides/job-search-tabs/
+
+Updated 29 November 2026
+
+**Short answer.** Don't use open tabs as your list of applications. Keep one simple list, in a spreadsheet or a note, with the company, the role, the link, the date and what happens next. Save each posting you apply to as a PDF with Ctrl+P (⌘+P on a Mac) → Save as PDF, because postings come down. Then the tabs can close.
+
+## Why job tabs pile up
+
+A job search opens tabs from every direction: job boards, company career pages, the company's own site, a salary check, a half-finished application form. Each one is a decision you haven't made yet, so it stays open. A week in, there are forty tabs, and nothing in the tab strip says which ones you applied to, which you're still deciding about, and which closed last Tuesday.
+
+Tabs also make a poor record. A posting can be taken down the day the role is filled, and the tab then shows an error, or reloads into something else. If an interviewer asks about the description you applied to, the tab may not have it any more.
+
+## Keep one list, not forty tabs
+- **Start a list.** A spreadsheet or a note is enough. One row per role: company, role, link, the date you found it, the date you applied, and the next step with its date.
+- **Save each posting you apply to.** Press Ctrl+P (⌘+P on a Mac), set the destination to *Save as PDF*, and keep the file next to the CV and letter you sent. The text stays with you after the posting comes down.
+- **Close the tab once it's in the list.** The link is in the row, so the tab has done its job.
+- **Look at the list, not the tab strip.** Once a week, chase anything waiting longer than you expected, and mark what's closed.
+
+## Use tab groups for stages
+
+While you're still working through roles, Chrome's tab groups keep the open ones apart. Hold Ctrl (⌘ on a Mac) and click the tabs that belong together, right-click one of them and add them to a new group from the menu. Name groups by stage, such as *To read*, *Applying* and *Interviews*, and click a group's name to collapse it while you work on another. To jump to one posting, press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type the company's name.
+
+At the end of a session, save a stage you're not working on as a bookmark folder: move its tabs into their own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac). More ways in [how to save tabs for later](https://simmer.addobari.com/guides/save-tabs-for-later/).
+
+If your list ends up as a column of links, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/) to open a whole stage in tabs again. The tool runs in the page and sends nothing anywhere.
+
+## Where Simmer fits
+
+Simmer sorts your open tabs into the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. A company's careers page, its posting and the application form you opened from them tend to land together. When you've applied and want the window back, put that task on the back burner: every tab of it is saved first, in Chrome's storage on your computer and in your bookmarks if you choose, then they close. When the interview invitation comes, Bring back reopens the whole set, in its group.
+
+To be plain about it: Simmer keeps tabs, not pages. It saves the address, so a posting that has been taken down won't come back with it; keep the PDF for that. It isn't an application tracker, it doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo.
+
+## Questions
+### How do I keep track of job applications?
+Keep one list, in a spreadsheet or a note, with the company, role, link, date applied and next step. Save each posting as a PDF when you apply, then close its tab.
+
+### How do I save a job posting before it's taken down?
+Open the posting in Chrome, press Ctrl+P (⌘+P on a Mac), choose Save as PDF as the destination and save it. A bookmark only keeps the link, which stops working when the posting comes down.
+
+### How do I stop job search tabs piling up?
+Put each role in your list as you find it and close the tab. Keep the roles you're still working on in tab groups by stage, and save a stage you're not on as a bookmark folder with Ctrl+Shift+D (⌘+Shift+D on a Mac).
+
+### Can Simmer track my job applications?
+No. It isn't an application tracker. It sorts your open tabs into tasks, so a job search's tabs can be put away together and brought back in one click. Keep dates and next steps in your own list.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
