@@ -825,6 +825,57 @@ No. It isn't an application tracker. It sorts your open tabs into tasks, so a jo
 
 ---
 
+# Comparing products in too many tabs? How to narrow it down
+Source: https://simmer.addobari.com/guides/comparing-products-in-tabs/
+
+Updated 30 November 2026
+
+**Short answer.** Write down the two or three things that will decide it before you open another tab, then cut the pile to three finalists and close everything else. Note each finalist's price, link and the date in one short list, put two of them side by side in their own windows, and choose from the list rather than the tab strip.
+
+## Why comparing opens so many tabs
+
+Buying anything that costs more than a meal turns into research. Every product page links to three similar ones, every review mentions a rival, and each shop shows a slightly different price. None of the tabs is finished, so none of them closes. A few evenings later there are thirty tabs, several of them the same laptop in different shops, and the reason you ruled one out is gone.
+
+More tabs don't make the choice easier. They make you compare everything with everything, when only a few details decide it.
+
+## Narrow it down in four steps
+- **Write down what decides it.** Two or three things that matter to you, such as weight under 1.5 kg, a battery that lasts a working day, a price ceiling. Anything that fails one of them can close right away.
+- **Keep one tab per product.** If the same model is open in four shops, keep the shop you'd buy from and note the others' prices. Duplicates are most of a comparison pile.
+- **Cut to three finalists.** Put the survivors in one tab group: hold Ctrl (⌘ on a Mac), click their tabs, right-click one of them and add them to a new group named after what you're buying.
+- **Make a short list.** In a note: each finalist's name, price, link, the date, and the one thing that would rule it out. Prices change, so the date matters.
+
+## Put two side by side
+
+Drag a tab down out of the tab strip and it becomes its own window. On Windows, press the Windows key with ← or → to snap each window to half the screen. On a Mac, hold the pointer over the green button at the top left of a window and choose to tile it to the left or right of the screen. Two products at once is about as many as anyone can really compare.
+
+Inside one window, Ctrl+1 to Ctrl+8 (⌘+1 to ⌘+8 on a Mac) jump to the first eight tabs, and Ctrl+9 to the last, so you can flick between finalists without hunting. The rest are on the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet.
+
+## When you aren't ready to decide
+
+Many purchases wait for a payday, a sale or a second opinion. Don't leave the finalists open for weeks. Move the group into its own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark every tab in it into one folder, then close the window. More ways in [how to close all your tabs without losing them](https://simmer.addobari.com/guides/close-all-tabs/).
+
+## Where Simmer fits
+
+Simmer sorts your open tabs into the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. The reviews and shop pages you opened from one search for a camera tend to land together as one task, apart from the work tabs around them. When the decision has to wait, put the task on the back burner: every tab is saved first, in Chrome's storage on your computer and in your bookmarks if you choose, then they close. Bring back reopens all of them, in their group, when you're ready to buy.
+
+To be plain about it: Simmer keeps tabs, not prices. It doesn't watch for price drops or compare products, it doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo.
+
+## Questions
+### How do I compare products without opening so many tabs?
+Decide the two or three things that matter before you search, close anything that fails one of them, keep one tab per product, and cut to three finalists in one tab group.
+
+### How do I see two tabs side by side in Chrome?
+Drag one tab out of the tab strip so it becomes its own window. On Windows, snap each window to half the screen with the Windows key and an arrow key. On a Mac, hold the pointer over the green button and tile the window left or right.
+
+### How do I save product tabs until I'm ready to buy?
+Put the finalists in their own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark them all into one folder, then close the window. Note the prices and the date, since prices change.
+
+### Does Simmer track prices?
+No. It saves the tabs of a task, such as choosing a camera, and brings them all back in one click. Check the price again when you return.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

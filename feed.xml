@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Comparing products in too many tabs? How to narrow it down</title>
+    <link href="https://simmer.addobari.com/guides/comparing-products-in-tabs/"/>
+    <id>https://simmer.addobari.com/guides/comparing-products-in-tabs/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Choosing a laptop or a camera across thirty tabs: write down what decides it, cut to three finalists, compare two side by side, and close the rest safely.</summary>
+  </entry>
   <entry>
     <title>Too many job tabs open? How to track your applications</title>
     <link href="https://simmer.addobari.com/guides/job-search-tabs/"/>
