@@ -876,6 +876,55 @@ No. It saves the tabs of a task, such as choosing a camera, and brings them all 
 
 ---
 
+# Planning a trip with too many tabs open? Keep it in one place
+Source: https://simmer.addobari.com/guides/trip-planning-tabs/
+
+Updated 1 December 2026
+
+**Short answer.** Split the trip into its decisions, such as getting there, where to stay and what to do, and give each one a tab group. Close each group once it's decided: put the booking in one trip note with its confirmation saved as a PDF, and bookmark the ideas you haven't decided on. Then the tabs aren't holding the trip.
+
+## Why a trip ends up as forty tabs
+
+A trip is a dozen small decisions made over weeks: dates, flights or trains, a place to stay, how to get from the airport, a few things worth doing, somewhere to eat on the first night. Each one opens comparison tabs, and nothing tells you which tabs are booked, which are still options and which you already ruled out. By the time you leave, the plan lives in a tab strip that a restart could wipe.
+
+## One group per decision
+- **List the decisions.** *Getting there*, *Where to stay*, *Things to do*, *Food*. Four or five are enough for most trips.
+- **Make a tab group for each.** Hold Ctrl (⌘ on a Mac) and click the tabs that belong together, right-click one of them and add them to a new group. Name it after the decision.
+- **Work on one decision at a time.** Click the other groups' names to collapse them. To jump to one page, press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type a word from its title.
+- **Close a group when it's decided.** Book it, write it down, and close every tab in that group, including the options you didn't pick.
+
+## Keep what's booked in one note
+
+Once something is booked, the tab is the wrong place for it. Keep one note for the trip, in date order: what, when, the booking reference and a link. Save each confirmation page as a PDF with Ctrl+P (⌘+P on a Mac) and the *Save as PDF* destination, and put the files with the note, so you have them offline when the hotel's wifi doesn't work.
+
+## Bookmark the maybes
+
+The restaurants and day trips you might get to are worth keeping, not keeping open. Move them into their own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark them all into one folder named after the trip. If you've collected the ideas as a list of links in a message or a note, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/) to open them all again when you're there. The tool runs in the page and sends nothing anywhere.
+
+The same approach works for any project that's spread over weeks; a job search is another, in [how to keep track of job applications](https://simmer.addobari.com/guides/job-search-tabs/).
+
+## Where Simmer fits
+
+Simmer sorts your open tabs into the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. A trip's tabs tend to land together as one task, apart from your work. Between planning evenings, put the trip on the back burner: every tab is saved first, in Chrome's storage on your computer and in your bookmarks if you choose, then they close. Bring back reopens the whole trip, in its group, the next time you sit down to plan.
+
+To be plain about it: Simmer keeps tabs, not bookings. It doesn't save confirmations or pages offline, so keep the PDFs for that. It doesn't sync to your phone or another computer, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo.
+
+## Questions
+### How do I keep track of tabs when planning a trip?
+Give each decision, such as flights, where to stay and things to do, its own tab group. When one is booked, write it in a trip note, save the confirmation as a PDF and close that group.
+
+### How do I save travel bookings so I can see them offline?
+Open the confirmation page in Chrome, press Ctrl+P (⌘+P on a Mac), choose Save as PDF and keep the file with your trip note. A bookmark only keeps the link, which needs a connection.
+
+### How do I save trip ideas without keeping the tabs open?
+Move them into their own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome bookmarks every tab in the window into one folder you can name after the trip.
+
+### Can Simmer put a whole trip's tabs away and bring them back?
+Yes. It finds the trip's tabs as one task, saves them before closing them, and reopens them all together with Bring back. It runs in Chrome on a computer and doesn't sync to your phone.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

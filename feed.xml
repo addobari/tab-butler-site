@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Planning a trip with too many tabs open? Keep it in one place</title>
+    <link href="https://simmer.addobari.com/guides/trip-planning-tabs/"/>
+    <id>https://simmer.addobari.com/guides/trip-planning-tabs/</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Flights, stays and things to do, all in tabs: give each decision a group, keep bookings in one note with saved confirmations, and put the rest away.</summary>
+  </entry>
   <entry>
     <title>Comparing products in too many tabs? How to narrow it down</title>
     <link href="https://simmer.addobari.com/guides/comparing-products-in-tabs/"/>
