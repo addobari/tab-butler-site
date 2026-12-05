@@ -39,6 +39,7 @@ Key facts:
 - [Chrome slow with too many tabs? What to close first](https://simmer.addobari.com/guides/chrome-slow-too-many-tabs/): When Chrome lags and the fan won't stop: find the tabs using the processor, turn on Energy Saver, check extensions, and close whole tasks you can bring back.
 - [Afraid to close your tabs? How to close them safely](https://simmer.addobari.com/guides/tab-anxiety/): Closing tabs feels risky when you can't get them back. Learn Chrome's three ways back, and save each window with your next step in its name.
 - [How to export all your open Chrome tabs as a list of links](https://simmer.addobari.com/guides/export-chrome-tabs/): Chrome has no export button for open tabs. Bookmark the window, copy the links out of the bookmark manager, and paste them anywhere, with no extension needed.
+- [Closed a Chrome window by mistake? How to reopen it](https://simmer.addobari.com/guides/reopen-closed-window/): Bring back a whole Chrome window you closed, every tab of it: the shortcut, Recently closed, what to do if Chrome quit too, and what can't come back.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

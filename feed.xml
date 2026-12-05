@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-06T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Closed a Chrome window by mistake? How to reopen it</title>
+    <link href="https://simmer.addobari.com/guides/reopen-closed-window/"/>
+    <id>https://simmer.addobari.com/guides/reopen-closed-window/</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Bring back a whole Chrome window you closed, every tab of it: the shortcut, Recently closed, what to do if Chrome quit too, and what can&#x27;t come back.</summary>
+  </entry>
   <entry>
     <title>How to export all your open Chrome tabs as a list of links</title>
     <link href="https://simmer.addobari.com/guides/export-chrome-tabs/"/>

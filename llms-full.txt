@@ -1083,6 +1083,62 @@ It copies them. In the side panel's Tools tab, Copy links, Copy titles and links
 
 ---
 
+# Closed a Chrome window by mistake? How to reopen it
+Source: https://simmer.addobari.com/guides/reopen-closed-window/
+
+Updated 6 December 2026
+
+**Short answer.** Press Ctrl+Shift+T (⌘+Shift+T on a Mac) in any Chrome window. If the window was the last thing you closed, it comes back with all its tabs. If you've closed other tabs since, open the ⋮ menu, point to History and click the window under Recently closed.
+
+## Reopen it with the shortcut
+
+Chrome keeps a short list of what you've closed, newest first, and Ctrl+Shift+T (⌘+Shift+T on a Mac) takes the top item off it. A closed window counts as one item, so it comes back as a window, every tab in it.
+
+If you closed a few tabs after the window, those come back first, one per press. Keep pressing until the window appears. Do it soon: the longer you browse, the further down the list the window goes.
+
+## Pick it from Recently closed
+
+When the window is a long way back, choose it directly instead.
+- **Open the ⋮ menu** at the top right of Chrome.
+- **Point to History.** Under Recently closed, single tabs show their title, and a window shows how many tabs it held.
+- **Click the window.** Chrome opens it again with all its tabs.
+
+## If Chrome closed with it
+
+On Windows, closing the last window quits Chrome. Open Chrome again. If Settings → On startup is set to *Continue where you left off*, your windows come back by themselves. If not, press Ctrl+Shift+T straight away, before you open and close anything else, or use Recently closed. On a Mac, closing the last window leaves Chrome running, so the shortcut works as usual.
+
+Don't restart Chrome over and over hoping the window will appear: each start can replace what Chrome remembers of the session before. If a restart or an update is what took your tabs, follow [Chrome lost your tabs after a restart](https://simmer.addobari.com/guides/chrome-lost-tabs-after-restart/) instead.
+
+## What can't come back
+
+Incognito windows. Chrome keeps no record of them, so neither the shortcut nor Recently closed can reopen one. Single pages from an ordinary window can still be found in History with Ctrl+H (⌘+Y on a Mac), but by then they're loose pages, not the set you had together.
+
+## Make the next one harmless
+
+Before you close a window you might want again, press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome bookmarks every tab in it into one folder, which stays put however much you close afterwards. To open them all again, right-click the folder and open all its bookmarks. If what you have is a list of links in a note, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/); it runs in the page and sends nothing anywhere.
+
+## Where Simmer fits
+
+Simmer reads your open tabs and names the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. When you put a task on the back burner, its tabs are saved first, in Chrome's storage on your computer and in your bookmarks if you choose, and only then close. Bring back reopens the whole set, however long ago it was and however much you've closed since. Each action is listed under Recently with Undo.
+
+To be plain about it: Simmer doesn't take snapshots of the windows you still have open, so a window you close yourself is Chrome's to reopen, with the steps above. It doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start.
+
+## Questions
+### How do I reopen a window I closed in Chrome?
+Press Ctrl+Shift+T (⌘+Shift+T on a Mac). If the window was the last thing you closed, it comes back with all its tabs. Otherwise open the ⋮ menu, point to History and click the window under Recently closed.
+
+### Why does Ctrl+Shift+T open a tab instead of my window?
+It reopens the most recent thing you closed first. If you closed tabs after the window, keep pressing until the window comes back, or pick the window from History → Recently closed.
+
+### Can I reopen a closed Incognito window?
+No. Chrome keeps no record of Incognito windows, so they aren't in Recently closed and the shortcut can't bring them back.
+
+### Does Simmer bring back windows I closed?
+It brings back the tasks you put away with it, every tab, in one click, however long ago. A window you closed yourself is reopened with Chrome's own Ctrl+Shift+T or Recently closed.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
