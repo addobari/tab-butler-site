@@ -925,6 +925,164 @@ Yes. It finds the trip's tabs as one task, saves them before closing them, and r
 
 ---
 
+# Chrome slow with too many tabs? What to close first
+Source: https://simmer.addobari.com/guides/chrome-slow-too-many-tabs/
+
+Updated 2 December 2026
+
+**Short answer.** A slow Chrome and a loud fan usually come from a few tabs that keep working in the background, not from the number of tabs alone. Open Chrome's Task Manager (Shift+Esc on Windows and ChromeOS, or ⋮ → More tools → Task manager), sort by *CPU* and close or end the tabs at the top. Then turn on Energy Saver in Settings → Performance, and close the tasks you aren't working on in a way you can bring back.
+
+## Why a lot of tabs makes Chrome slow
+
+Most tabs sit still once they've loaded. A few don't: video, live dashboards, chat and mail, maps, design tools, and pages full of ads keep running scripts in the background. Each one asks the processor for a little work, and together they keep it busy, so the computer heats up, the fan spins and everything you click waits its turn. A long strip makes this likely, because the more tabs are open, the more of them are the busy kind.
+
+Memory is the other half: when tabs fill it, the computer slows while it shuffles pages around. That side is covered in [Chrome using too much memory](https://simmer.addobari.com/guides/chrome-memory-tabs/). This guide is about the processor, the one that makes the fan loud.
+
+## Find the tabs that are working hardest
+- **Open the Task Manager.** Press Shift+Esc on Windows and ChromeOS, or choose More tools → Task manager from the ⋮ menu on any computer.
+- **Sort by CPU.** Click the *CPU* column so the busiest tabs, extensions and helper processes are at the top. Watch it for a few seconds: a tab that stays high while you aren't using it is the one to deal with.
+- **Close it or end it.** Close the tab if you're done with it. If you still need it, select it and press *End process*: the tab stays in the strip and loads again when you click it.
+
+A tab playing sound shows a speaker on its tab. If a page keeps playing something you didn't ask for, right-click its tab and choose *Mute site*, or close it.
+
+## Settings that help
+- **Energy Saver.** In Settings → Performance, Energy Saver limits background activity and visual effects such as smooth scrolling and video frame rates. Choose whether it turns on only when the battery is low or whenever the computer is unplugged.
+- **Memory Saver.** On the same page, Memory Saver frees memory from tabs you haven't used for a while. They stay in the strip and load again when you click them.
+- **Extensions.** Each extension appears in the Task Manager too. Turn off the ones you don't use at chrome://extensions and see whether Chrome speeds up.
+- **Background apps.** If the fan keeps going after you close Chrome, look in Settings → System and turn off *Continue running background apps when Google Chrome is closed*.
+- **Updates.** Open ⋮ → Help → About Google Chrome to install a waiting update. Chrome asks you to relaunch.
+
+Before you relaunch, check Settings → On start-up is set to *Continue where you left off*, so your windows come back. For the keyboard shortcuts that close and reopen tabs fast, keep the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet open.
+
+## Close what you aren't working on, without losing it
+
+The Task Manager deals with today's busiest tab. The strip grows back because most tabs are open "for later": a purchase you haven't decided, a trip half planned, a bug you'll return to. Closing them is what keeps Chrome quiet, and the reason people don't is that a closed tab feels like a lost one.
+
+Simmer sorts your open tabs into the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. Put a task on the back burner and its tabs are saved, then close, so Chrome stops running them. One click on Bring back reopens every tab of it, in its group. Simmer can also put tabs you haven't used for a while to sleep, like Memory Saver.
+
+Simmer doesn't watch the processor or find the busy tab for you: the Task Manager does that. Nothing happens before you press Start, mail, chat and calendars stay open, and everything Simmer does is listed under Recently with Undo.
+
+## Questions
+### Why is Chrome so slow when I have a lot of tabs open?
+A few of the tabs are probably still working in the background, such as video, dashboards or pages with ads, and together they keep the processor busy. Open Chrome's Task Manager, sort by CPU and close or end the busiest ones.
+
+### Why does my laptop fan get loud when Chrome is open?
+The fan spins up when the processor is busy for a long time. In Chrome that's usually one or two tabs or an extension; the Task Manager's CPU column shows which. Energy Saver in Settings → Performance cuts background activity.
+
+### Does Chrome's Energy Saver close my tabs?
+No. It limits background activity and visual effects such as smooth scrolling and video frame rates. Your tabs stay where they are.
+
+### Will closing tabs make Chrome faster?
+Closing the busy ones does at once. Closing whole tasks you aren't working on keeps it fast, as long as you can bring them back: bookmark them first with Ctrl+Shift+D (⌘+Shift+D on a Mac), or put the task on the back burner in Simmer.
+
+
+---
+
+# Afraid to close your tabs? How to close them safely
+Source: https://simmer.addobari.com/guides/tab-anxiety/
+
+Updated 3 December 2026
+
+**Short answer.** Closing feels risky when you don't trust you can get the tab back, so make sure you can before you close anything. Press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark every tab in the window into one folder, and name it after the job and your next step. Then close the window. If you close something by mistake, Ctrl+Shift+T (⌘+Shift+T) brings it back.
+
+## What you're afraid of losing
+
+It's rarely the page. Most pages are a search away. What's hard to get back is the thought around it: which five pages went together, how far you'd got, and what you meant to do next. An open tab holds all of that just by sitting there, which is why closing it feels like dropping something. More on why in [why you keep so many tabs open](https://simmer.addobari.com/guides/why-tabs-pile-up/).
+
+So the fix isn't willpower. It's having somewhere safe for the thought to go, and knowing for certain that you can get back anything you close.
+
+## Chrome's three ways back
+
+Learn these once and a closed tab stops being a lost one.
+- **Undo the last close.** Press Ctrl+Shift+T (⌘+Shift+T on a Mac). Chrome reopens the last tab or window you closed. Press it again to go further back.
+- **Recently closed.** Open the ⋮ menu and point to History. Closed tabs and whole windows are listed, a window with how many tabs it held. Click one to reopen it.
+- **History.** Press Ctrl+H (⌘+Y on a Mac) and search for a word from the page. It finds single pages you visited, unless you've cleared your history or used an Incognito window.
+
+Try it now: close a tab you don't need and bring it back with Ctrl+Shift+T. Seeing it work once does more than reading about it.
+
+## Save the thought, then close
+
+The three ways back find pages. To keep the set and the reason, save it before you close.
+- **One job per window.** Drag tabs that belong together into their own window, so each window is one thing: the camera, the trip, the report.
+- **Bookmark the window.** Press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome puts every tab in the window into one new folder.
+- **Put the next step in the name.** Not "Camera" but "Camera: read reviews of the last two". When you come back, the folder tells you where you were.
+- **Close the window.** Everything in it is in the folder, and the window itself is in Recently closed for a while too.
+
+Start with the easy ones: search results, home pages, and documents you can open again from their own app. Closing those costs nothing, and the strip gets shorter before you reach the hard decisions. If your safety net is a list of links in a note, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/) to open them all again; the tool runs in the page and sends nothing anywhere.
+
+## Where Simmer fits
+
+Simmer is built around that fear. It reads your open tabs and names the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. Put a task on the back burner and every tab of it is saved first, in Chrome's storage on your computer and in your bookmarks if you choose, and only then closes. Bring back reopens the whole set, in its group. Each time it puts something away, Simmer writes it under Recently, such as "Put Kyoto trip away, 4 tabs.", with Undo next to it.
+
+To be plain about it: Simmer doesn't take snapshots of the windows you still have open, it doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and mail, chat, calendars and pinned tabs stay open.
+
+## Questions
+### Why am I afraid to close my tabs?
+Usually because a tab holds more than the page: which pages went together, how far you'd got and what you meant to do next. Saving the set with a name that says your next step keeps that, so the tab can close.
+
+### How do I get back a tab I closed by mistake?
+Press Ctrl+Shift+T (⌘+Shift+T on a Mac) to reopen the last tab or window you closed, again to go further back. You can also open the ⋮ menu, point to History and pick it from Recently closed.
+
+### Is it safe to close all my tabs in Chrome?
+Yes, once they're saved. In each window press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark every tab into one folder, name it, then close the window. Incognito tabs are never kept, so copy anything you need from them first.
+
+### Can I undo it if Simmer puts tabs away?
+Yes. Every tab is saved before it closes, Bring back reopens the whole task, and each action is listed under Recently with Undo.
+
+
+---
+
+# How to export all your open Chrome tabs as a list of links
+Source: https://simmer.addobari.com/guides/export-chrome-tabs/
+
+Updated 4 December 2026
+
+**Short answer.** Chrome has no button that exports your open tabs, but two steps do it without an extension. Press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark every tab in the window into one folder. Then open that folder in the bookmark manager, select all its bookmarks and copy them: Chrome copies the links, one per line, ready to paste into a note, an email or a document.
+
+## Why you'd want the list
+
+A list of links is the most portable form a set of tabs can take. You can paste it into a message for a colleague, keep it in your notes next to the work it belongs to, move it to another browser or computer, or simply have a copy that doesn't depend on Chrome remembering your windows. It's also the safest thing to make before a reinstall or a fresh start.
+
+## Copy every tab in a window as links
+- **Bookmark the window.** Press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome puts every tab in the window into one new folder. Give it a name you'll recognise.
+- **Open the bookmark manager.** Press Ctrl+Shift+O (⌘+Option+B on a Mac), or type chrome://bookmarks in the address bar, and click the folder you just made.
+- **Select all and copy.** Click the first bookmark in the list, press Ctrl+A (⌘+A) to select them all, then Ctrl+C (⌘+C).
+- **Paste it anywhere.** In a note, an email or a text file, the paste is one link per line.
+
+Have several windows? Repeat the first step in each, so each window becomes its own folder and its own list. To copy just one tab's link, click the address bar (or press Ctrl+L, ⌘+L on a Mac) and copy.
+
+## Save them as a file
+
+For a file instead of a paste, use the bookmark manager's ⋮ menu at the top right and choose *Export bookmarks*. Chrome saves an HTML file that any browser can import and that opens as a page of links. It holds all your bookmarks, not only the folder you just made, so it doubles as a backup.
+
+If you'd rather have the list tidy first, paste it into [Links to bookmarks](https://simmer.addobari.com/tools/links-to-bookmarks/): it takes out duplicates and tracking tags and gives you a bookmarks file sorted into a folder per site, or the same links as Markdown. To open a pasted list again as tabs, use [Open many links at once](https://simmer.addobari.com/tools/open-links/). Both tools run in the page and send nothing anywhere.
+
+## Then you can close the tabs
+
+Once the links are in a folder and a note, the tabs have done their job. Close the window; if you change your mind, Ctrl+Shift+T (⌘+Shift+T) reopens it. More ways in [how to save Chrome tabs for later](https://simmer.addobari.com/guides/save-tabs-for-later/).
+
+## Where Simmer fits
+
+Simmer's side panel has the copy built in. Open the *Tools* tab, and under *Copy and open links* choose *Copy links* for one link per line, *Copy titles and links*, or *Copy as Markdown*. It copies the tabs you've ticked, or the whole window if you haven't ticked any, without making bookmarks first. The same section takes a pasted list and opens every link in it.
+
+Simmer also sorts your open tabs into the things you're in the middle of, so you can put a whole task on the back burner, saved first, and bring every tab of it back in one click. To be plain about it: Simmer doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I export all my open tabs in Chrome?
+Press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark every tab in the window into a folder. Open that folder in the bookmark manager, press Ctrl+A then Ctrl+C (⌘+A, ⌘+C), and paste: you get one link per line.
+
+### Can I copy all tab URLs in Chrome without an extension?
+Yes. Bookmark the window's tabs into one folder with Ctrl+Shift+D, then select and copy that folder's bookmarks in the bookmark manager. Chrome copies their links as plain text.
+
+### How do I save my open tabs to a file?
+Bookmark them into a folder, then in the bookmark manager open the ⋮ menu and choose Export bookmarks. Chrome saves an HTML file with all your bookmarks that any browser can import.
+
+### Does Simmer export tabs?
+It copies them. In the side panel's Tools tab, Copy links, Copy titles and links and Copy as Markdown copy your ticked tabs, or the whole window, to the clipboard.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

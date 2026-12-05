@@ -5,8 +5,32 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to export all your open Chrome tabs as a list of links</title>
+    <link href="https://simmer.addobari.com/guides/export-chrome-tabs/"/>
+    <id>https://simmer.addobari.com/guides/export-chrome-tabs/</id>
+    <published>2026-12-04T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Chrome has no export button for open tabs. Bookmark the window, copy the links out of the bookmark manager, and paste them anywhere, with no extension needed.</summary>
+  </entry>
+  <entry>
+    <title>Afraid to close your tabs? How to close them safely</title>
+    <link href="https://simmer.addobari.com/guides/tab-anxiety/"/>
+    <id>https://simmer.addobari.com/guides/tab-anxiety/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Closing tabs feels risky when you can&#x27;t get them back. Learn Chrome&#x27;s three ways back, and save each window with your next step in its name.</summary>
+  </entry>
+  <entry>
+    <title>Chrome slow with too many tabs? What to close first</title>
+    <link href="https://simmer.addobari.com/guides/chrome-slow-too-many-tabs/"/>
+    <id>https://simmer.addobari.com/guides/chrome-slow-too-many-tabs/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>When Chrome lags and the fan won&#x27;t stop: find the tabs using the processor, turn on Energy Saver, check extensions, and close whole tasks you can bring back.</summary>
+  </entry>
   <entry>
     <title>Planning a trip with too many tabs open? Keep it in one place</title>
     <link href="https://simmer.addobari.com/guides/trip-planning-tabs/"/>
