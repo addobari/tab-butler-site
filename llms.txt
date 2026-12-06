@@ -40,6 +40,7 @@ Key facts:
 - [Afraid to close your tabs? How to close them safely](https://simmer.addobari.com/guides/tab-anxiety/): Closing tabs feels risky when you can't get them back. Learn Chrome's three ways back, and save each window with your next step in its name.
 - [How to export all your open Chrome tabs as a list of links](https://simmer.addobari.com/guides/export-chrome-tabs/): Chrome has no export button for open tabs. Bookmark the window, copy the links out of the bookmark manager, and paste them anywhere, with no extension needed.
 - [Closed a Chrome window by mistake? How to reopen it](https://simmer.addobari.com/guides/reopen-closed-window/): Bring back a whole Chrome window you closed, every tab of it: the shortcut, Recently closed, what to do if Chrome quit too, and what can't come back.
+- [How to get your Chrome tabs onto another computer](https://simmer.addobari.com/guides/sync-tabs-between-computers/): See what's open on your other computer, move a whole window as a bookmark folder, or carry the links over without signing in. What syncs, and what doesn't.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

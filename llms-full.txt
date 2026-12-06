@@ -1139,6 +1139,61 @@ It brings back the tasks you put away with it, every tab, in one click, however 
 
 ---
 
+# How to get your Chrome tabs onto another computer
+Source: https://simmer.addobari.com/guides/sync-tabs-between-computers/
+
+Updated 7 December 2026
+
+**Short answer.** Sign in to Chrome with sync turned on, on both computers. Then on either one, press Ctrl+H (⌘+Y on a Mac) and open *Tabs from other devices* to see what's open on the other. To move a whole window, bookmark its tabs into one folder with Ctrl+Shift+D (⌘+Shift+D): the folder appears wherever your bookmarks sync.
+
+## Turn on sync, once
+
+Chrome moves tabs between computers only through your Google account. Click your profile picture at the top right of Chrome and turn on sync, on each computer, with the same account. In Settings → *You and Google* you can choose what syncs; for this, keep *Bookmarks* and *Open tabs* on.
+
+Don't want Chrome signed in to an account? Skip to [without signing in](https://simmer.addobari.com/guides/thout-signing-in) below.
+
+## See what's open on the other computer
+- **Open History.** Press Ctrl+H (⌘+Y on a Mac).
+- **Choose Tabs from other devices.** Each computer and phone signed in to your account is listed with the tabs it had open when it last synced.
+- **Click a tab to open it here.** It opens as a new tab; the other computer keeps its copy.
+
+This is good for one or two pages. For a whole piece of work, move the set as a folder instead.
+
+## Move a whole window as a folder
+- **Bookmark the window.** On the first computer, press Ctrl+Shift+D (⌘+Shift+D on a Mac) and name the folder after the work.
+- **Find it on the other computer.** Once bookmarks have synced, the folder is in the bookmark manager, Ctrl+Shift+O (⌘+Option+B on a Mac), in the same place you saved it.
+- **Open them all.** Right-click the folder and open all its bookmarks, in a new window if you like.
+
+Saved tab groups sync too when you're signed in, so a group you saved on one computer can be reopened on the other.
+
+## Without signing in
+
+A list of links travels anywhere: an email to yourself, a shared note, a file on a USB stick. Copy every tab in a window as links, as in [how to export your open Chrome tabs](https://simmer.addobari.com/guides/export-chrome-tabs/), and send the list across. On the other computer, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/) to open them all as tabs. The tool runs in the page and sends nothing anywhere.
+
+For a lot of folders at once, use the bookmark manager's ⋮ menu → *Export bookmarks* on one computer and *Import bookmarks* on the other. The file holds all your bookmarks.
+
+## Where Simmer fits
+
+Simmer reads your open tabs and names the things you're in the middle of, so you can put a whole task on the back burner, saved first, and bring every tab of it back in one click. Its side panel also copies the tabs you've ticked, or the whole window, as a list of links, ready to send to the other computer.
+
+To be plain about it: Simmer has no sync of its own. What it saves stays in Chrome's storage on the computer where you saved it. If you choose to save put-away tabs to your bookmarks as well, those bookmarks sync wherever Chrome syncs your bookmarks. It works in Chrome on a computer only, not on phones. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I sync tabs between two computers in Chrome?
+Sign in to Chrome with the same account on both and turn on sync, with Open tabs and Bookmarks on. Then each computer's open tabs appear in the other's History under Tabs from other devices.
+
+### How do I see the tabs open on my other computer?
+Press Ctrl+H (⌘+Y on a Mac) and choose Tabs from other devices. It lists what each signed-in device had open when it last synced; click a tab to open it.
+
+### Can I move my tabs to another computer without signing in to Chrome?
+Yes. Copy the window's tabs as a list of links, send it to yourself, and paste it into a tool that opens many links at once on the other computer. Or export your bookmarks to a file and import it there.
+
+### Does Simmer sync tabs between computers?
+No. What Simmer saves stays on the computer where you saved it. If you also save put-away tabs to bookmarks, those sync wherever Chrome syncs bookmarks.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
