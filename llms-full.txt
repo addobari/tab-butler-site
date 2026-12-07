@@ -1194,6 +1194,60 @@ No. What Simmer saves stays on the computer where you saved it. If you also save
 
 ---
 
+# Too many tabs on a small laptop screen? Make room
+Source: https://simmer.addobari.com/guides/tabs-on-a-small-laptop/
+
+Updated 8 December 2026
+
+**Short answer.** Stop reading the tab strip: press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type a word from the tab's title to jump to it. Then make room: pin the few tabs you keep open all day, collapse tab groups you aren't using, and give each task its own window.
+
+## Why a small screen makes it worse
+
+Chrome shares the width of the window between your tabs. On a laptop, titles are cut short after a dozen or so, then only icons are left, and pages from the same site look identical. You end up clicking through tabs to find one, which is slower than it feels. The fix is to stop relying on the strip to see your work.
+
+## Find a tab without reading it
+- **Search your tabs.** Ctrl+Shift+A (⌘+Shift+A on a Mac) lists every open tab, in every window, with its full title. Type part of the title or address and press Enter.
+- **Jump by position.** Ctrl+1 to Ctrl+8 (⌘+1 to ⌘+8) go to the first eight tabs, Ctrl+9 (⌘+9) to the last.
+- **Step through.** Ctrl+Tab goes to the next tab, Ctrl+Shift+Tab to the one before.
+
+Keep the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet open for a week and they become habit. More ways to find one in [how to find a tab you lost](https://simmer.addobari.com/guides/find-a-lost-tab/).
+
+## Make the tab strip shorter
+- **Pin what stays open all day.** Right-click your mail or calendar tab and choose *Pin*. A pinned tab shrinks to its icon and stays at the left.
+- **Collapse groups you aren't using.** Put tabs that belong together into a tab group, then click the group's name to fold it down to a single label.
+- **Close the duplicates.** Search results you've finished with, the second copy of the same page, sign-in pages: these are most of a long strip.
+
+## Give the page more room
+- **Hide the bookmarks bar** with Ctrl+Shift+B (⌘+Shift+B on a Mac); the same keys bring it back.
+- **Zoom out a step** with Ctrl and minus (⌘ and minus); Ctrl+0 (⌘+0) resets it.
+- **Go full screen** for reading: F11 on Windows, Ctrl+⌘+F on a Mac.
+
+## One task per window
+
+Ten tabs about one thing are easy to work through; forty about five things aren't, on any screen. Drag a task's tabs into their own window, and switch windows with Alt+Tab on Windows, or ⌘+` on a Mac. A window you won't need today can be bookmarked with Ctrl+Shift+D (⌘+Shift+D) and closed, which does more for a small screen than any setting.
+
+## Where Simmer fits
+
+Simmer reads your open tabs and lists the things you're in the middle of, by name, so you don't have to read a strip of icons to know what's open. Put a task on the back burner and its tabs are saved first, then close; Bring back reopens the whole set in its group when you need it. Mail, chat, calendars and pinned tabs stay open. Its side panel takes some width too, so close it once you've chosen.
+
+To be plain about it: Simmer doesn't sync to other computers, and it works in Chrome on a computer only, not on phones or tablets. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I see more tabs on a small screen in Chrome?
+You can't make the titles fit, so stop needing them: press Ctrl+Shift+A (⌘+Shift+A on a Mac) to search tabs by name, pin the tabs you keep open all day, and collapse tab groups you aren't using.
+
+### How do I find a tab when I can't read the titles?
+Press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type a word from the title or address. Chrome lists matching tabs from every window; press Enter to switch.
+
+### Do pinned tabs take up less space?
+Yes. A pinned tab shrinks to its icon and stays at the left of the strip. Right-click a tab and choose Pin; choose Unpin to undo it.
+
+### Does Simmer work on a laptop?
+Yes, in Chrome on any computer. It doesn't run on phones or tablets.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

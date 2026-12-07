@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Too many tabs on a small laptop screen? Make room</title>
+    <link href="https://simmer.addobari.com/guides/tabs-on-a-small-laptop/"/>
+    <id>https://simmer.addobari.com/guides/tabs-on-a-small-laptop/</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>When tabs shrink to icons on a small screen: jump to a tab by name, pin and collapse what stays, give the page more room, and keep one task per window.</summary>
+  </entry>
   <entry>
     <title>How to get your Chrome tabs onto another computer</title>
     <link href="https://simmer.addobari.com/guides/sync-tabs-between-computers/"/>
