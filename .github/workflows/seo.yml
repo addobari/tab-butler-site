@@ -77,15 +77,41 @@ jobs:
         run: |
           urls=$({ grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<loc>//' -e 's/<\/loc>//'; echo "$SITE/llms.txt"; } | tr '\n' ' ')
           echo "urls=$urls" >> "$GITHUB_OUTPUT"
-      - uses: lycheeverse/lychee-action@v2
+      # GitHub Pages now and then answers 503 for a few seconds. lychee's --max-retries covers timeouts and 429
+      # but not a 503 (lychee 0.24), and it reuses that answer for every page that links the same file, so one
+      # hiccup failed the whole job. So: check once, and if anything failed, wait a minute and check again.
+      # Only the second check can fail the job; a link that is really broken fails both.
+      - name: Check links
+        id: first
+        uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --no-progress --max-concurrency 8 --max-retries 3 --timeout 30
             --accept 200,206,429
             --exclude '^https://unsplash\.com'
             ${{ steps.pages.outputs.urls }}
+          fail: false
+          jobSummary: false
+      - name: Some links failed; wait a minute before checking again
+        if: steps.first.outputs.exit_code != '0'
+        run: |
+          echo "First check found errors (lychee exit ${{ steps.first.outputs.exit_code }}):"
+          cat lychee/out.md || true
+          sleep 60
+      - name: Check links again
+        if: steps.first.outputs.exit_code != '0'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 4 --max-retries 3 --timeout 30
+            --accept 200,206,429
+            --exclude '^https://unsplash\.com'
+            ${{ steps.pages.outputs.urls }}
           fail: true
           jobSummary: true
+      - name: Summary
+        if: steps.first.outputs.exit_code == '0'
+        run: echo '## Broken links (live) - none found' >> "$GITHUB_STEP_SUMMARY"
 
   lighthouse:
     name: Lighthouse
