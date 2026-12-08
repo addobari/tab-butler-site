@@ -1248,6 +1248,64 @@ Yes, in Chrome on any computer. It doesn't run on phones or tablets.
 
 ---
 
+# How to open the same pages every time Chrome starts
+Source: https://simmer.addobari.com/guides/chrome-start-up-settings/
+
+Updated 9 December 2026
+
+**Short answer.** Open Chrome's ⋮ menu, choose Settings, then *On startup*, and pick *Open a specific page or set of pages*. Add each page with *Add a new page*, or open the pages you want first and click *Use current pages*. Chrome opens that set each time it starts.
+
+## Set your startup pages
+- **Open the pages you want** each morning, and close the rest: mail, calendar, the team chat, whatever you start the day with.
+- **Open Settings.** Use the ⋮ menu at the top right, or type chrome://settings/onStartup in the address bar and press Enter.
+- **Choose Open a specific page or set of pages.** Click *Use current pages* to fill the list from your open tabs, or *Add a new page* to type an address yourself.
+- **Check the list.** Each page has a ⋮ button to edit or remove it.
+
+The pages open when Chrome itself starts, not each time you open a new window. On a Mac, closing the last window leaves Chrome running, so quit it with ⌘+Q to see them next time.
+
+## The three startup choices
+| Setting | What opens | Good for |
+| --- | --- | --- |
+| Open the New Tab page | One empty tab | Starting fresh every time |
+| Continue where you left off | The tabs and windows you had when Chrome closed | Work that runs over several days |
+| Open a specific page or set of pages | The same list, every time | A fixed morning routine |
+
+You can pick only one. If you want yesterday's tabs and your fixed pages too, choose *Continue where you left off* and pin the fixed pages: right-click each tab and choose *Pin*. Pinned tabs come back with the rest of the session. More on that setting in [how to pick up where you left off](https://simmer.addobari.com/guides/pick-up-where-you-left-off/).
+
+## A set for some days, not every day
+
+Pages you need on Mondays, or only for one project, don't belong in the startup list. Open them, press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark them all into one folder, and name it. When you need them, right-click the folder on the bookmarks bar and open all its bookmarks. If the set lives in a note as a list of links, paste it into [Open many links at once](https://simmer.addobari.com/tools/open-links/); it runs in the page and sends nothing anywhere.
+
+## Add a Home button
+
+In Settings → *Appearance*, turn on *Show home button* and enter the address of one page. A house icon appears next to the address bar and takes the current tab there. Alt+Home does the same on Windows, ⌘+Shift+H on a Mac.
+
+## If the startup pages change by themselves
+
+If Chrome opens a search page or a site you never chose, something else changed the setting. Look at *On startup*: Chrome names an extension there when one is controlling it. Turn that extension off in chrome://extensions and set your pages again. If no extension is named, Settings → *Reset settings* → *Restore settings to their original defaults* puts the startup pages back; it also turns extensions off, which you can turn on again one by one. On a work computer, your employer may set the startup pages for you, and then you can't change them.
+
+## Where Simmer fits
+
+Startup pages are the same every day. What you were in the middle of yesterday isn't. Simmer reads your open tabs and names the things you're working on, and once a day it can open a short list of them: *Yesterday you were on 3 things*, each with Open. A task you put on the back burner is saved first, then closes, and Bring back reopens every tab of it in one click. Your startup pages and pinned tabs stay as Chrome opens them.
+
+To be plain about it: Simmer doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I make Chrome open specific pages when it starts?
+Open Settings, choose On startup and pick Open a specific page or set of pages. Add pages one by one with Add a new page, or click Use current pages to use the tabs you have open.
+
+### Why doesn't Chrome open my startup pages?
+They open only when Chrome itself starts. On a Mac, closing the window leaves Chrome running; quit it with ⌘+Q. Also check that On startup is still set to your pages: an extension can change it.
+
+### Can Chrome continue where I left off and open my startup pages too?
+Not both as settings; you pick one. Choose Continue where you left off and pin the pages you want every day, and they come back with the session.
+
+### Why does Chrome open a page I didn't choose when it starts?
+An extension or other software changed the setting. Settings shows which extension controls it; turn that off, or use Reset settings to restore the defaults.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
