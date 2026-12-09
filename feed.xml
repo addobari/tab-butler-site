@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to move tabs between Chrome windows</title>
+    <link href="https://simmer.addobari.com/guides/move-tabs-between-windows/"/>
+    <id>https://simmer.addobari.com/guides/move-tabs-between-windows/</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>Move one tab, several tabs or a whole tab group to another Chrome window or a new one, merge two windows into one, and what can&#x27;t be moved.</summary>
+  </entry>
   <entry>
     <title>How to open the same pages every time Chrome starts</title>
     <link href="https://simmer.addobari.com/guides/chrome-start-up-settings/"/>

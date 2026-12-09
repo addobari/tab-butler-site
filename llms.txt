@@ -43,6 +43,7 @@ Key facts:
 - [How to get your Chrome tabs onto another computer](https://simmer.addobari.com/guides/sync-tabs-between-computers/): See what's open on your other computer, move a whole window as a bookmark folder, or carry the links over without signing in. What syncs, and what doesn't.
 - [Too many tabs on a small laptop screen? Make room](https://simmer.addobari.com/guides/tabs-on-a-small-laptop/): When tabs shrink to icons on a small screen: jump to a tab by name, pin and collapse what stays, give the page more room, and keep one task per window.
 - [How to open the same pages every time Chrome starts](https://simmer.addobari.com/guides/chrome-start-up-settings/): Set Chrome to open your mail, calendar and the rest each time it starts, fill the list from your open tabs, fix pages that change by themselves, and keep a set for later.
+- [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/): Move one tab, several tabs or a whole tab group to another Chrome window or a new one, merge two windows into one, and what can't be moved.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

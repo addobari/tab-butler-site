@@ -1306,6 +1306,64 @@ An extension or other software changed the setting. Settings shows which extensi
 
 ---
 
+# How to move tabs between Chrome windows
+Source: https://simmer.addobari.com/guides/move-tabs-between-windows/
+
+Updated 10 December 2026
+
+**Short answer.** Right-click the tab, choose *Move tab to another window*, and pick a window or *New window*. Or drag the tab by its title into the other window's tab strip. To move several at once, Ctrl+click (⌘+click on a Mac) each tab first, then move them together.
+
+## Move one tab
+- **From the menu.** Right-click the tab and choose *Move tab to another window*. Chrome lists your other windows by the title of their current tab, plus *New window*. Click one and the tab moves there.
+- **By dragging.** Drag the tab by its title and drop it among the tabs of another window. Drop it anywhere off the tab strip instead and it becomes a window of its own.
+
+Either way the tab itself moves, not a copy, so nothing reloads from scratch and nothing is left behind.
+
+## Move several tabs at once
+- **Select the tabs.** Click the first one, then Ctrl+click (⌘+click on a Mac) each of the others. To take a run of tabs side by side, click the first and Shift+click the last.
+- **Move them.** Right-click any of the selected tabs and choose *Move tabs to another window*, or drag one of them: the rest come along.
+- **Check the window you left.** If you moved every tab out of it, that window closes by itself.
+
+## Move a whole tab group
+
+Right-click the group's name in the tab strip and choose *Move group to new window*. To put the group into a window you already have, drag the group's name into that window's tab strip; every tab in the group goes with it, and the group keeps its name and colour.
+
+## Merge two windows into one
+
+Chrome has no button for this. In the window you want to empty, click its first tab and Shift+click its last, so every tab is selected. Then right-click one of them, choose *Move tabs to another window* and pick the window to keep. The emptied window closes. With more windows, repeat it for each one.
+
+Before merging forty tabs into one window, ask whether you'll use them today. A window you won't need can be bookmarked whole with Ctrl+Shift+D (⌘+Shift+D on a Mac) and closed. If you close one by mistake, [here's how to reopen it](https://simmer.addobari.com/guides/reopen-closed-window/).
+
+## What can't be moved
+
+Tabs can't move between an Incognito window and an ordinary one, or between two Chrome profiles. Each keeps its own sign-ins and history apart, so Chrome won't mix them. Copy the address from the address bar and paste it into a tab on the other side instead.
+
+## Tell your windows apart
+
+The move menu names windows by whichever tab is showing, which is hard to read with five of them. Give each one a name: right-click an empty part of its tab strip and choose *Name window*. The name shows in the move menu and when you switch windows. To get between windows, Alt+Tab on Windows, ⌘+` on a Mac. More keys like these are on the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet.
+
+## Where Simmer fits
+
+Most moving is sorting: pulling a task's tabs out of a mixed window so you can work on it. Simmer reads your open tabs and names the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer, so the sorting is done before you start dragging. Put a task on the back burner and its tabs are saved first, then close; Bring back reopens the whole set in its group when you need it.
+
+To be plain about it: Simmer doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I move a tab to another window in Chrome?
+Right-click the tab, choose Move tab to another window and pick the window, or New window. You can also drag the tab by its title into the other window's tab strip.
+
+### How do I move several tabs to a new window at once?
+Ctrl+click (⌘+click on a Mac) each tab, or click the first and Shift+click the last. Then right-click one of them and choose Move tabs to another window, or drag them out together.
+
+### How do I merge all my Chrome windows into one?
+Chrome has no merge button. In each window you want to empty, select every tab with Shift+click, right-click and choose Move tabs to another window, then pick the window to keep.
+
+### Can I move a tab from an Incognito window to a normal one?
+No. Chrome keeps Incognito and ordinary windows apart, and the same goes for different profiles. Copy the address and open it in the other window instead.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
