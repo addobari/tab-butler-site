@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Chrome tabs keep reloading? How to stop it</title>
+    <link href="https://simmer.addobari.com/guides/chrome-tabs-reloading/"/>
+    <id>https://simmer.addobari.com/guides/chrome-tabs-reloading/</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Why Chrome reloads a tab when you switch back to it, how to keep the sites you&#x27;re working in awake, and what to do with the tabs you aren&#x27;t using.</summary>
+  </entry>
   <entry>
     <title>How to move tabs between Chrome windows</title>
     <link href="https://simmer.addobari.com/guides/move-tabs-between-windows/"/>

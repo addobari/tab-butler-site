@@ -1364,6 +1364,64 @@ No. Chrome keeps Incognito and ordinary windows apart, and the same goes for dif
 
 ---
 
+# Chrome tabs keep reloading? How to stop it
+Source: https://simmer.addobari.com/guides/chrome-tabs-reloading/
+
+Updated 11 December 2026
+
+**Short answer.** Chrome's Memory Saver puts tabs you haven't used for a while to sleep, and a sleeping tab reloads when you go back to it. Open Settings → *Performance* and add the sites you're working in under *Always keep these sites active*, or turn Memory Saver off. If tabs still reload, the computer is short of memory, an extension is putting tabs to sleep, or the site refreshes itself.
+
+## Why a tab reloads when you switch back
+
+An open tab keeps its whole page in memory. To keep Chrome fast, Memory Saver takes tabs you haven't looked at for a while out of memory and leaves them in the tab strip. Chrome calls them inactive. When you click one, Chrome loads the page again from the start: a video goes back to the beginning, a long page jumps to the top, and some sites ask you to sign in again.
+
+Chrome leaves a tab awake while it's playing sound or video, sharing your screen, downloading, or holding a form you've half filled in, and it never puts pinned tabs to sleep.
+
+## Keep the sites you work in awake
+- **Open Performance settings.** From the ⋮ menu choose Settings, then *Performance*, or type chrome://settings/performance in the address bar.
+- **Add your sites.** Next to *Always keep these sites active*, click *Add*. Pick from the sites you have open, or type an address such as docs.google.com.
+- **Or make it gentler.** Memory Saver has three levels: *Moderate* waits longest before a tab goes inactive, *Balanced* is the one Chrome recommends, *Maximum* is the quickest.
+- **See which tabs are asleep.** Turn on *Inactive tabs appearance* and an inactive tab's icon is drawn inside a ring, so a reload won't take you by surprise.
+
+You can turn Memory Saver off on the same page. Then every tab stays in memory, which is fine on a computer with plenty of it and slow on one without.
+
+## If tabs still reload with Memory Saver off
+- **The computer is low on memory.** Chrome still frees tabs when memory runs short, whatever the setting. Type chrome://discards in the address bar to see which tabs it has taken out of memory. The cure is fewer open tabs, not a setting.
+- **An extension is putting tabs to sleep.** Tab suspenders and tab managers often do. Check each one's settings, or turn them off one at a time in chrome://extensions to find it.
+- **The site refreshes itself.** News front pages, dashboards and some web apps reload on a timer, or sign you out after a while. Chrome can't stop that; the site's own settings sometimes can.
+
+To see which tabs use the most memory in the first place, see [Chrome using too much memory](https://simmer.addobari.com/guides/chrome-memory-tabs/).
+
+## Before a tab reloads on you
+
+Anything you've typed and not sent can be lost when a page reloads, especially if the site signs you out. For a long message or form, write it somewhere else first and paste it in, or keep that site on the *Always keep these sites active* list.
+
+## The tabs you aren't using
+
+Most tabs that go to sleep are ones you opened for something you haven't finished: a purchase, a trip, a question from last week. Keeping them open costs memory, and Memory Saver only hides the cost. Closing them frees it for good, if you can get them back. Bookmark a set with Ctrl+Shift+D (⌘+Shift+D on a Mac) before you close them, or keep the links in a note and reopen them with [Open many links at once](https://simmer.addobari.com/tools/open-links/).
+
+## Where Simmer fits
+
+Simmer reads your open tabs and lists the things you're in the middle of. Put a task on the back burner and its tabs are saved first, then close, so they stop using memory at all; Bring back reopens the whole set in its group when you need it.
+
+Simmer also puts tabs to sleep, after 30 minutes unused by default, and they reload when you click them, just like Chrome's. It never does this to the tab you're on, pinned tabs or tabs playing sound. To change it, open Simmer's Settings → *Clearing tabs*: set *Put idle tabs to sleep after* to 0 to stop it, or list a site under *Never archive these sites* to keep that site awake. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo. It works in Chrome on a computer only.
+
+## Questions
+### Why do my Chrome tabs reload when I switch back to them?
+Memory Saver has made them inactive to free memory, and an inactive tab reloads when you open it. Chrome also does this when the computer is low on memory, and some extensions and sites do it too.
+
+### How do I stop Chrome from refreshing tabs automatically?
+Open Settings → Performance and add the site under Always keep these sites active, or turn Memory Saver off. If tabs still reload, check your extensions and how much memory the computer has free.
+
+### Will I lose what I typed when a tab reloads?
+It can happen. Memory Saver leaves a tab with a half-filled form awake, but a low-memory reload or a site that signs you out can lose it. Write long text somewhere else first.
+
+### Is it bad to turn off Memory Saver?
+Not on a computer with plenty of memory. With little memory, Chrome and the computer slow down; keeping fewer tabs open helps more than any setting.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
