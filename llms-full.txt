@@ -1422,6 +1422,59 @@ Not on a computer with plenty of memory. With little memory, Chrome and the comp
 
 ---
 
+# Duplicate tabs in Chrome? How to close them
+Source: https://simmer.addobari.com/guides/close-duplicate-tabs/
+
+Updated 12 December 2026
+
+**Short answer.** Press Ctrl+Shift+A (⌘+Shift+A on a Mac) to search your open tabs, type part of the page's name, and close the extra copies from the list. Chrome doesn't close duplicates by itself, so with many of them, select the copies with Ctrl+click and close them together, or let an extension close every duplicate in one go.
+
+## Why the same page ends up open twice
+
+Most duplicates aren't opened on purpose. A link in an email or a chat opens a new tab each time you click it. You search for a page you already have open because finding the tab is slower than searching again. You come back to a task in a second window and open its pages afresh. After a week, the same document, inbox or search result can be open three or four times, each copy using memory and taking room in the tab strip.
+
+## Find and close them with Chrome alone
+- **Search your tabs.** Press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type a word from the page's title or address. Every open tab that matches is listed, from all your windows, so the copies show up side by side.
+- **Close the extras from the list.** Point at a copy you don't need and click the ✕ next to it. Keep the one you were last working in: it's the one with your place on the page.
+- **Close several at once.** In the tab strip, click one copy, then Ctrl+click (⌘+click on a Mac) the others, and press Ctrl+W (⌘+W). Every selected tab closes together.
+
+The tab search is also how to find any tab you've lost sight of; [How to find a tab you lost in Chrome](https://simmer.addobari.com/guides/find-a-lost-tab/) covers the rest of it.
+
+## If you closed the wrong copy
+
+Press Ctrl+Shift+T (⌘+Shift+T on a Mac) to reopen the last tab you closed, and again for the one before. Tabs you closed together come back together. Anything you'd typed into the page and not sent may be gone, so check a copy before you close it if it holds a half-written message or form.
+
+## Stop opening the same page again
+- **Switch instead of opening.** Start typing a page's address or title in the address bar. If it's already open, Chrome suggests *Switch to this tab*; pick that and you go to the open copy instead of loading a new one.
+- **Pin the pages you always have open.** Right-click your mail or calendar tab and choose *Pin*. A pinned tab stays at the left of the strip, small and easy to find, so you go back to it rather than open another.
+- **Keep one window per task.** Duplicates pile up when the same task is spread across windows. Move its tabs into one with *Move tab to another window* from the tab's right-click menu.
+
+## Pages that only look the same
+
+Two tabs can show the same page with different addresses: one ends in #comments, one carries a tracking tag such as utm_source, one has www. and one doesn't. They're the same page, and you can close either. Two copies of a web app, such as a spreadsheet, can be different files with the same title, though, so look at the address before you close one. For a list of links you've collected, [Open many links at once](https://simmer.addobari.com/tools/open-links/) takes out duplicates and tracking tags before it opens anything.
+
+## Where Simmer fits
+
+Simmer counts the pages you have open more than once, across all your windows, and shows it in the side panel: *3 duplicate tabs open*, with a *Close duplicates* button. It treats pages that differ only by #, www., a trailing slash or a tracking tag as the same page. For each one it keeps the tab you're on, otherwise a pinned copy, otherwise the one you used last, and closes the rest. It never touches Incognito windows.
+
+It doesn't close duplicates by itself; you press the button. The closing is listed under Recently with Undo, which reopens every tab it closed. Simmer works in Chrome on a computer only.
+
+## Questions
+### How do I close duplicate tabs in Chrome?
+Press Ctrl+Shift+A (⌘+Shift+A on a Mac), type part of the page's name to list every copy, and close the extras with the ✕. To close several at once, Ctrl+click them in the tab strip and press Ctrl+W.
+
+### Does Chrome have a setting to stop duplicate tabs?
+Chrome doesn't close duplicates by itself. Typing a page's name in the address bar and choosing Switch to this tab takes you to the copy that's already open instead of opening another.
+
+### How do I find which tabs are duplicates?
+Search your tabs with Ctrl+Shift+A (⌘+Shift+A on a Mac). The list covers every window, so copies of the same page appear together.
+
+### I closed the wrong tab. Can I get it back?
+Yes. Press Ctrl+Shift+T (⌘+Shift+T on a Mac) to reopen the last tab you closed, and again for the one before.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
