@@ -1475,6 +1475,59 @@ Yes. Press Ctrl+Shift+T (⌘+Shift+T on a Mac) to reopen the last tab you closed
 
 ---
 
+# How to keep work and personal tabs apart in Chrome
+Source: https://simmer.addobari.com/guides/work-and-personal-tabs/
+
+Updated 13 December 2026
+
+**Short answer.** Give each side its own Chrome profile: click your profile picture at the top right of Chrome, choose *Add Chrome profile*, and sign in to work in one and your own account in the other. Each profile opens in its own window with its own bookmarks, history and passwords. If two profiles is more than you need, keep one window, or one tab group, for each side instead.
+
+## Why work and home end up in the same window
+
+A browser doesn't know which tab is which. A delivery you're tracking opens next to a work report, a holiday search sits between two tickets, and by the afternoon both halves of the day share one tab strip. It's hard to stop thinking about one while the other is in view, and easy to share your screen with the wrong tab showing.
+
+## The cleanest split: a profile for each
+- **Add a profile.** Click your profile picture at the top right of Chrome and choose *Add Chrome profile*. Sign in with your work account, or carry on without one.
+- **Make it easy to tell apart.** Pick a name, a picture and a colour. The colour fills the window's frame, so you can see at a glance which side you're in.
+- **Switch between them.** Click the profile picture and choose the other profile. It opens in a window of its own, and both can stay open side by side.
+
+Each profile keeps its own bookmarks, history, passwords and settings, and its own extensions. You're signed in to different accounts in each, so your work mail never opens in your personal window by accident. To edit or remove a profile, click the profile picture and choose *Manage Chrome profiles*. Removing one erases its bookmarks, history and passwords from the computer, so export anything you want to keep first.
+
+If you sign in to the work profile with an account your employer runs, your employer's rules can apply to that profile. That's one more reason to keep personal browsing in a profile of your own.
+
+## A lighter split in one profile
+- **A window for each side.** Keep work tabs in one window and personal tabs in another. To move a tab across, right-click it and choose *Move tab to another window*; [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/) covers moving whole groups.
+- **A tab group for each side.** Right-click a tab, choose *Add tab to new group*, and name it Home. Click the group's name to collapse it, and its tabs fold away until you click again.
+- **Pin what stays all day.** Right-click your work mail or calendar and choose *Pin*, so it stays small at the left and doesn't get lost among the rest.
+
+One profile is simpler, but it shares one history, one set of sign-ins and one set of bookmarks, so the two sides still meet in the address bar's suggestions.
+
+## Put one side away at the end of the day
+
+A split only helps if the other side is out of sight. When you stop work, bookmark the work window's tabs with Ctrl+Shift+D (⌘+Shift+D on a Mac), name the folder after what you'll do first tomorrow, and close the window. In the morning, right-click the folder and choose *Open all*. With separate profiles you can simply close the work window: set its *On startup* setting to *Continue where you left off* and its tabs return the next time you open that profile. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet lists the keys for all of this on one page.
+
+## Where Simmer fits
+
+Simmer reads your open tabs and lists the things you're in the middle of, so the holiday search and the work report show up as separate things rather than one pile. Put the personal ones on the back burner when you start work and their tabs are saved, then close; Bring back reopens every tab of one in its group in the evening.
+
+Chrome runs extensions per profile, so Simmer keeps a separate list in each profile you add it to, and it never moves tabs between profiles. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo. It works in Chrome on a computer only.
+
+## Questions
+### How do I separate work and personal browsing in Chrome?
+Add a second Chrome profile: click your profile picture at the top right, choose Add Chrome profile, and sign in to work in one and your personal account in the other. Each profile has its own window, bookmarks, history and passwords.
+
+### Can I have two Chrome profiles open at the same time?
+Yes. Each profile opens in its own window, and you can keep both open side by side and switch with the profile picture.
+
+### Do Chrome profiles share bookmarks and passwords?
+No. Each profile keeps its own bookmarks, history, passwords, settings and extensions. Removing a profile erases them from the computer.
+
+### How do I keep work tabs separate without a second profile?
+Keep a window for each side, or a tab group for each that you collapse when you aren't using it. Bookmark the work window's tabs into a folder before you close it at the end of the day.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

@@ -46,6 +46,7 @@ Key facts:
 - [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/): Move one tab, several tabs or a whole tab group to another Chrome window or a new one, merge two windows into one, and what can't be moved.
 - [Chrome tabs keep reloading? How to stop it](https://simmer.addobari.com/guides/chrome-tabs-reloading/): Why Chrome reloads a tab when you switch back to it, how to keep the sites you're working in awake, and what to do with the tabs you aren't using.
 - [Duplicate tabs in Chrome? How to close them](https://simmer.addobari.com/guides/close-duplicate-tabs/): Find the pages you have open twice, close the extra copies by hand or all at once, get one back if you closed the wrong one, and stop opening the same page again.
+- [How to keep work and personal tabs apart in Chrome](https://simmer.addobari.com/guides/work-and-personal-tabs/): Give work and home their own Chrome profile, or keep both in one with a window or a tab group each, and put one side away at the end of the day.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

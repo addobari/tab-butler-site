@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to keep work and personal tabs apart in Chrome</title>
+    <link href="https://simmer.addobari.com/guides/work-and-personal-tabs/"/>
+    <id>https://simmer.addobari.com/guides/work-and-personal-tabs/</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>Give work and home their own Chrome profile, or keep both in one with a window or a tab group each, and put one side away at the end of the day.</summary>
+  </entry>
   <entry>
     <title>Duplicate tabs in Chrome? How to close them</title>
     <link href="https://simmer.addobari.com/guides/close-duplicate-tabs/"/>
