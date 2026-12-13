@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-13T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Holiday shopping in too many tabs? Keep one gift list</title>
+    <link href="https://simmer.addobari.com/guides/holiday-gift-tabs/"/>
+    <id>https://simmer.addobari.com/guides/holiday-gift-tabs/</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Gift ideas for everyone, spread over forty tabs: keep one list by person, close each tab once it&#x27;s written down, and track orders until they arrive.</summary>
+  </entry>
   <entry>
     <title>How to keep work and personal tabs apart in Chrome</title>
     <link href="https://simmer.addobari.com/guides/work-and-personal-tabs/"/>

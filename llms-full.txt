@@ -1528,6 +1528,62 @@ Keep a window for each side, or a tab group for each that you collapse when you 
 
 ---
 
+# Holiday shopping in too many tabs? Keep one gift list
+Source: https://simmer.addobari.com/guides/holiday-gift-tabs/
+
+Updated 14 December 2026
+
+**Short answer.** Keep one list with a line for each person: the idea, the link, the price, and whether it's ordered and has arrived. Once an idea is on the list, close its tab. Keep tabs open only for the people you're still deciding on, one tab group each, and save every order confirmation as a PDF so the tabs that tracked it can go too.
+
+## Why gift shopping fills the tab strip
+
+Shopping for one thing is a comparison. Shopping for six people is six comparisons at once, each started on a different evening, plus order pages, delivery tracking and a few ideas for someone you haven't decided on. None of it is finished until the parcel arrives, so none of it closes. By mid-December the tab strip holds a scarf in three shops, two board games, a parcel tracker and a recipe you were going to send someone.
+
+The tabs are doing the job of a list, badly. They can't tell you who still needs something, what you've spent, or which parcel hasn't come.
+
+## One list, one line per person
+- **Start the list.** A note or a spreadsheet with a line for each person and these columns: idea, link, price, ordered, arrived. Put your budget at the top.
+- **Move each tab onto it.** Go through the tab strip from the left. For every gift idea, copy the address into the person's line with the price, then close the tab.
+- **Keep open only what's undecided.** For a person you're still choosing for, right-click one of their tabs, choose *Add tab to new group* and name the group after them. Add their other tabs the same way, and click the group's name to fold it away.
+- **Decide one person at a time.** Open one group, pick, add the choice to the list, and close the group. If the choice is between products, [Comparing products in too many tabs?](https://simmer.addobari.com/guides/comparing-products-in-tabs/) walks through narrowing it down.
+
+Every link on the list can come back later. Paste a person's links into [Open many links at once](https://simmer.addobari.com/tools/open-links/) and they open together in new tabs.
+
+## Track orders until they arrive
+
+An order is the moment to close tabs, not open more. On the shop's confirmation page, press Ctrl+P (⌘+P on a Mac), set the destination to *Save as PDF*, and save it in one folder for this year's gifts. Write the order number and the expected delivery date on the person's line and mark it ordered. The confirmation email has the tracking link, so the shop's tab can close.
+
+When a parcel arrives, mark it arrived. Anything ordered but not arrived a few days before you need it is the line to chase.
+
+## Keep it a surprise on a shared computer
+
+Open gift tabs, and the address bar's suggestions, can give a present away to anyone who uses the same Chrome. Three ways to keep it hidden:
+- **Shop in an Incognito window.** Press Ctrl+Shift+N (⌘+Shift+N on a Mac). Chrome doesn't save the pages you visit there to your history, and closing every Incognito window clears what it kept for them. Files you download and bookmarks you make there do stay, so keep the PDFs somewhere private.
+- **Use your own Chrome profile.** A profile has its own history, bookmarks and windows; [how to keep work and personal tabs apart](https://simmer.addobari.com/guides/work-and-personal-tabs/) shows how to add one.
+- **Remove a page from history.** Press Ctrl+H (⌘+Y on a Mac), find the page, and choose *Remove from history* from its ⋮ menu.
+
+## Where Simmer fits
+
+Simmer sorts your open tabs into the things you're in the middle of, from what opened what, your tab groups and the tab titles, on your computer. Simmer reads your Chrome tab groups, so gift tabs you've grouped tend to land together as their own thing, apart from your work tabs. When you stop for the evening, put the gift shopping on the back burner: every tab is saved first, then closes, and Bring back reopens all of them, in their groups, the next night.
+
+To be plain about it: Simmer keeps tabs, not orders or prices. It doesn't track parcels or watch for sales, it never touches Incognito windows, it doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo.
+
+## Questions
+### How do I keep track of gift ideas without keeping tabs open?
+Keep one list with a line per person and copy each idea's link and price onto it, then close the tab. The links are there to open again when you're ready to buy.
+
+### How do I keep track of online orders for the holidays?
+Save each order confirmation as a PDF with Ctrl+P (⌘+P on a Mac) and Save as PDF, then note the order number and the expected delivery date on your gift list. Mark each one when it arrives.
+
+### How do I hide my Christmas shopping on a shared computer?
+Shop in an Incognito window, opened with Ctrl+Shift+N (⌘+Shift+N on a Mac), or in a Chrome profile of your own. Chrome doesn't save Incognito pages to your history, but downloads and bookmarks made there stay.
+
+### Does Simmer track orders or prices?
+No. Simmer saves the tabs of a task, such as gift shopping, and brings them all back in one click. It doesn't track parcels or prices.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
