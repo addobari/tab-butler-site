@@ -1584,6 +1584,66 @@ No. Simmer saves the tabs of a task, such as gift shopping, and brings them all 
 
 ---
 
+# A Toby alternative with no account and no saved-tab limit
+Source: https://simmer.addobari.com/guides/toby-alternative/
+
+Updated 15 December 2026
+
+**Short answer.** If you want a Toby alternative that needs no account and has no cap on saved tabs, Simmer is free, keeps everything in Chrome on your computer, and sorts your open tabs into tasks for you. If you need your saved tabs on several devices or shared with a team, keep Toby: that's what its account is for.
+
+We make Simmer, so read this with that in mind. What we say about Toby comes from its own site and help pages, checked in December 2026.
+
+## What Toby does well
+
+Toby saves tabs into collections inside Spaces, one Space per project, team or idea. One click saves every open tab, and you sort them later. You can search every Space by title, link or note, pin the tabs you need today to a list called Next, invite people into a shared Space, and turn a collection into a link anyone can open. Your Spaces sync across every browser and device you sign in to, with apps for the web, iOS and Android as well as the extension. [gettoby.com](https://www.gettoby.com/)
+
+## What the account and the free plan mean
+
+Toby needs an account. Its help pages say it "needs a free account so your tabs are saved safely and sync across your devices", which means your saved tabs are kept in that account rather than only in your browser.
+
+The free plan, Starter, holds up to 60 saved tabs per workspace. At 60 you can still open what you saved but can't save more until you're back under it. Unlimited saved tabs, removing duplicates, history search, private Spaces and Smart Sort, which groups related tabs for you, come with the paid plan at $6 per member a month, or $54 a year. Plans are per workspace, and a paid workspace pays for each member. You can export your saved tabs on every plan, as an HTML, JSON or text file. [Toby's plans](https://help.gettoby.com/support/solutions/articles/66000517157-productivity-plan)
+
+## How Simmer differs
+|  | Toby | Simmer |
+| --- | --- | --- |
+| What it keeps | Collections of links in Spaces | Tasks: the tabs for one thing you're doing |
+| Who sorts | You, or Smart Sort on the paid plan | Simmer finds the tasks itself, free |
+| Getting tabs back | Open a collection's tabs | Bring back one task, in its tab group |
+| Account | Yes | No |
+| Where tabs are kept | In your Toby account, synced | In Chrome on your computer |
+| Saved tabs on the free plan | Up to 60 per workspace | No cap |
+| Other devices and sharing | Yes | No |
+| Price | Free plan; $6 per member a month for more | Free |
+
+Simmer works out which tabs belong together from what opened what, your Chrome tab groups and a small model that compares tab titles on your computer, in English and Japanese. Put away saves a task's tabs and closes them; Bring back reopens the whole task. Mail, chat and calendars stay open by themselves, nothing happens before you press Start, and everything Simmer does is listed under Recently with Undo.
+
+## Bringing your Toby tabs along
+
+You don't need to move anything to start: Simmer begins with the tabs you have open. For what you saved in Toby, export it as a text file, then paste the text into [Links to bookmarks](https://simmer.addobari.com/tools/links-to-bookmarks/), which picks out every link and makes a bookmarks file Chrome can import. Or paste one collection's links into [Open many links at once](https://simmer.addobari.com/tools/open-links/) to open them as tabs, and Simmer will sort them from there. Both tools run in the page and send nothing anywhere.
+
+## When to keep Toby
+- **You want the same saved tabs on several computers or your phone.** Toby syncs through your account. Simmer doesn't sync, and works in Chrome on a computer only.
+- **You share links with a team.** Shared Spaces and share links are built for that.
+- **You want your tabs sorted into tasks without an account, a limit or a subscription:** that's Simmer.
+
+The two don't conflict, so you can keep Toby for shared links and use Simmer for the tabs open on your own computer. [OneTab, Session Buddy, Toby, Workona and Simmer compared](https://simmer.addobari.com/guides/tab-extensions-compared/) sets out the others too.
+
+## Questions
+### Is there a Toby alternative that doesn't need an account?
+Yes. Simmer is free and needs no account. It keeps your saved tabs in Chrome on your computer and sorts your open tabs into tasks for you. OneTab and Session Buddy also work without an account.
+
+### How many tabs can I save on Toby for free?
+Toby's free Starter plan holds up to 60 saved tabs per workspace. Past that you can still open them, but you can't save more until you're under 60 or on a paid plan.
+
+### Can I export my tabs from Toby?
+Yes. Toby exports on every plan as an HTML, JSON or text file. Paste the text into Simmer's free Links to bookmarks tool to turn it into a bookmarks file Chrome can import.
+
+### Does Simmer sync between computers like Toby?
+No. Simmer keeps everything in Chrome on the computer you use it on and sends nothing anywhere. If you need your tabs on several devices, Toby's account does that.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

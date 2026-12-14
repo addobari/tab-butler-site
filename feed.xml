@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>A Toby alternative with no account and no saved-tab limit</title>
+    <link href="https://simmer.addobari.com/guides/toby-alternative/"/>
+    <id>https://simmer.addobari.com/guides/toby-alternative/</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>What Toby does well, what its account and free plan limit mean, and how Simmer differs: tasks found for you, a whole task back in one click, free, with no account.</summary>
+  </entry>
   <entry>
     <title>Holiday shopping in too many tabs? Keep one gift list</title>
     <link href="https://simmer.addobari.com/guides/holiday-gift-tabs/"/>
