@@ -1644,6 +1644,61 @@ No. Simmer keeps everything in Chrome on the computer you use it on and sends no
 
 ---
 
+# How to snooze a tab in Chrome until you need it
+Source: https://simmer.addobari.com/guides/snooze-tabs/
+
+Updated 16 December 2026
+
+**Short answer.** Chrome can't snooze a tab: it has no way to close a tab now and open it again at a set time. With Chrome alone, put the link where you'll look at that time, such as a calendar reminder, then close the tab. To have the tab come back by itself, use an extension; Simmer has *Snooze this tab* on its right-click menu, which reopens the tab this evening, tomorrow morning or next week.
+
+## Why "later" tabs stay open
+
+A tab you mean to come back to is a reminder: the form to fill in after payday, the article for the weekend, the ticket sale that opens on Friday. Leaving it open is the only reminder Chrome offers, so it stays. The trouble is that it reminds you all day, every day, except at the moment it matters. A dozen of these and the tab strip is mostly things you can't do yet.
+
+What you want is for the tab to be out of sight now and in front of you then.
+
+## Come back to a tab later with Chrome alone
+- **Copy the link.** Press Ctrl+L (⌘+L on a Mac) to select the address, then Ctrl+C (⌘+C).
+- **Put it where "later" is.** Make a calendar event, or a reminder on your phone, for the time you'll deal with it, and paste the link into it. That's the only way to be reminded at a set time without an extension.
+- **Close the tab.** Press Ctrl+W (⌘+W). If you close the wrong one, Ctrl+Shift+T (⌘+Shift+T) brings it back.
+
+Two other places in Chrome keep a page for later, though neither reminds you:
+- **Reading list.** Right-click the tab and choose *Add tab to reading list*. Good for articles; you still have to remember to look.
+- **A bookmark folder named for the day.** Press Ctrl+D (⌘+D) and save the page into a folder called *Friday* or *After the 25th*. For every tab in the window at once, use Ctrl+Shift+D (⌘+Shift+D). On the day, right-click the folder and choose *Open all*.
+
+[How to save Chrome tabs for later](https://simmer.addobari.com/guides/save-tabs-for-later/) compares these in more detail, and the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key above on one page.
+
+## What a snooze does that a bookmark doesn't
+
+A bookmark or a reading list waits for you to remember it. A snooze works the other way round: the tab closes now, and at the time you chose it opens again by itself, in front of you. You don't need to remember anything, which is the point. It suits things with a date: a sale, a deadline, a page to check once a parcel has shipped, a draft to look at with fresh eyes in the morning.
+
+It's a poor fit for a tab you'll need again within the hour. Pin that one instead: right-click it and choose *Pin*, and it stays small at the left of the tab strip.
+
+## Snooze a tab with Simmer
+- **Right-click the page** (anywhere on it, not the tab) and choose *Snooze this tab*.
+- **Pick when.** *For 3 hours*, *Until this evening* (7 pm), *Until tomorrow morning* (9 am), *Until the weekend* or *Until next week* (both 9 am). Times are your computer's own.
+- **Carry on.** The tab closes. At that time it opens again, back in its tab group if it had one. If Chrome is closed then, it opens the next time you start Chrome.
+
+To snooze several tabs at once or pick your own date and time, open Simmer's panel, choose *All tools* from the ⋯ menu and use *Snooze*. The same place lists what's snoozed, with *Open now* and *Cancel* for each. Every snooze is also listed under Recently, where Undo brings the tabs back straight away. If you've already opened the page again yourself, it isn't opened a second time.
+
+To be plain about the limits: Simmer won't snooze pinned tabs or anything in an Incognito window, it doesn't sync, so a tab comes back on the computer you snoozed it on, and it works in Chrome on a computer only. Snoozed tabs are kept in Chrome on your computer and sent nowhere.
+
+## Questions
+### Can you snooze a tab in Chrome?
+Not with Chrome alone: it has no way to close a tab and reopen it at a set time. Put the link in a calendar reminder and close the tab, or use an extension with a snooze, such as Simmer.
+
+### How do I get a reminder to open a web page later?
+Copy the page's address with Ctrl+L then Ctrl+C (⌘+L then ⌘+C on a Mac), and paste it into a calendar event or phone reminder set for when you'll need it. Then close the tab.
+
+### Where do snoozed tabs go in Simmer?
+They're saved in Chrome on your computer. Choose All tools from the ⋯ menu in Simmer's panel to see them, open one now, or cancel a snooze.
+
+### What happens if Chrome is closed when a snoozed tab is due?
+Simmer opens it the next time you start Chrome, back in its tab group if it had one.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

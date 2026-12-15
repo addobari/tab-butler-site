@@ -49,6 +49,7 @@ Key facts:
 - [How to keep work and personal tabs apart in Chrome](https://simmer.addobari.com/guides/work-and-personal-tabs/): Give work and home their own Chrome profile, or keep both in one with a window or a tab group each, and put one side away at the end of the day.
 - [Holiday shopping in too many tabs? Keep one gift list](https://simmer.addobari.com/guides/holiday-gift-tabs/): Gift ideas for everyone, spread over forty tabs: keep one list by person, close each tab once it's written down, and track orders until they arrive.
 - [A Toby alternative with no account and no saved-tab limit](https://simmer.addobari.com/guides/toby-alternative/): What Toby does well, what its account and free plan limit mean, and how Simmer differs: tasks found for you, a whole task back in one click, free, with no account.
+- [How to snooze a tab in Chrome until you need it](https://simmer.addobari.com/guides/snooze-tabs/): Chrome has no snooze button. Put a tab's link where you'll see it at the right time, or snooze it so it closes now and opens again this evening or next week.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.
