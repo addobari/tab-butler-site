@@ -1699,6 +1699,65 @@ Simmer opens it the next time you start Chrome, back in its tab group if it had 
 
 ---
 
+# Pinned tabs gone in Chrome? How to keep them
+Source: https://simmer.addobari.com/guides/pinned-tabs/
+
+Updated 17 December 2026
+
+**Short answer.** Pinned tabs belong to the window they're in, so they close when that window closes, and they come back only if Chrome reopens your last session. Press Ctrl+Shift+T (⌘+Shift+T on a Mac) to reopen the window they were in. Then set Settings → *On startup* to *Continue where you left off*, and bookmark your pinned tabs into a folder so you can pin them again in a minute if they ever go.
+
+## Why pinned tabs disappear
+
+A pinned tab feels permanent: it sits small at the left of the tab strip, showing only the site's icon, and it stays there all day. But Chrome treats it as an ordinary tab that's been moved to the front. It isn't saved anywhere of its own. So it goes whenever its window goes:
+- **Chrome starts fresh.** If *On startup* is set to open the New Tab page or a fixed set of pages, Chrome doesn't reopen your last session, and the pinned tabs were part of it.
+- **The window was closed on its own.** Close the window that holds your pinned tabs while another window stays open, and they close with it. On a Mac, closing the last window leaves Chrome running, and the next window you open is a new one.
+- **Chrome didn't close cleanly.** After a crash or a computer restart that stopped Chrome halfway, its record of the last session can be incomplete.
+- **It was an Incognito window.** Chrome keeps no record of Incognito windows, so pinned tabs there never come back.
+- **A different profile opened.** Pinned tabs belong to one Chrome profile. Click the profile picture at the top right: they may be in the other one.
+
+## Get them back now
+- **Don't restart Chrome again.** Each restart replaces Chrome's record of the last session. Work from the window you have.
+- **Reopen the window.** Press Ctrl+Shift+T (⌘+Shift+T on a Mac). It reopens the last thing you closed; keep pressing until the window with your pinned tabs comes back.
+- **Or use Recently closed.** Open the ⋮ menu, point to History, and click the window entry, listed with how many tabs it held.
+- **Pin them again if needed.** Right-click each tab and choose *Pin*.
+
+If none of that finds them, [Chrome lost your tabs after a restart?](https://simmer.addobari.com/guides/chrome-lost-tabs-after-restart/) has the rest of the steps, in the order most likely to work.
+
+## Keep them coming back
+- **Turn on Continue where you left off.** Open the ⋮ menu → Settings → *On startup* and choose *Continue where you left off*, or type chrome://settings/onStartup in the address bar. Chrome then reopens your windows when it starts, pinned tabs included.
+- **Quit Chrome, don't close windows one by one.** Use the ⋮ menu → Exit on Windows, or ⌘+Q on a Mac. Every window is kept as it was, including the one with your pinned tabs.
+- **Keep a copy in your bookmarks.** In the window with your pinned tabs, press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome bookmarks every tab in the window into one new folder; name it *Pinned* and delete the bookmarks you don't need from it. If they ever go, right-click the folder, choose *Open all*, and pin each one again.
+
+Chrome offers one startup choice at a time. If you'd rather start fresh each morning, set *On startup* to open your pinned pages as a fixed set instead; [How to open the same pages every time Chrome starts](https://simmer.addobari.com/guides/chrome-start-up-settings/) shows how.
+
+## Pinning, in short
+- **Pin or unpin.** Right-click the tab and choose *Pin*, or *Unpin*.
+- **Jump to it.** Pinned tabs come first in the strip, so Ctrl+1 (⌘+1 on a Mac) goes to the first one and Ctrl+2 to the second. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has the rest.
+- **Pin what you use all day.** Mail, calendar, chat, a music player. A page you'll finish this afternoon doesn't need a pin.
+- **They stay awake.** Chrome's Memory Saver never puts pinned tabs to sleep, so a pinned tab won't reload when you go back to it. That also means each one keeps using memory, so a dozen pins costs more than it looks.
+
+## Where Simmer fits
+
+Pinned tabs are the pages you keep open on purpose. Everything else in the window is usually something you're in the middle of. Simmer reads your open tabs and names those things, and when you put one on the back burner its tabs are saved first, then close; Bring back reopens the whole set in its group.
+
+Simmer leaves pinned tabs alone. It never closes them when it clears a window, never puts them to sleep, and won't snooze them. To be plain about it: Simmer doesn't take snapshots of the windows you have open, so pinned tabs that Chrome lost are Chrome's to bring back, with the steps above. It doesn't sync to other computers, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### Why did my pinned tabs disappear in Chrome?
+Pinned tabs close with their window. They come back only if Chrome reopens your last session, so they vanish when On startup is set to the New Tab page or fixed pages, when their window was closed on its own, or after Chrome closed badly.
+
+### How do I get my pinned tabs back?
+Press Ctrl+Shift+T (⌘+Shift+T on a Mac) until the window that held them reopens, or open the ⋮ menu → History and click the window under Recently closed. Don't restart Chrome again first.
+
+### How do I keep pinned tabs after restarting Chrome?
+Open Settings → On startup and choose Continue where you left off, then quit Chrome from its menu rather than closing windows one at a time. Chrome reopens your windows, pinned tabs included.
+
+### Will Simmer close my pinned tabs?
+No. Simmer never closes pinned tabs when it clears a window, never puts them to sleep, and won't snooze them.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

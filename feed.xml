@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Pinned tabs gone in Chrome? How to keep them</title>
+    <link href="https://simmer.addobari.com/guides/pinned-tabs/"/>
+    <id>https://simmer.addobari.com/guides/pinned-tabs/</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>Why pinned tabs vanish when Chrome closes, how to get them back now, and the one setting and one bookmark folder that keep them coming back.</summary>
+  </entry>
   <entry>
     <title>How to snooze a tab in Chrome until you need it</title>
     <link href="https://simmer.addobari.com/guides/snooze-tabs/"/>
