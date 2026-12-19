@@ -51,6 +51,8 @@ Key facts:
 - [A Toby alternative with no account and no saved-tab limit](https://simmer.addobari.com/guides/toby-alternative/): What Toby does well, what its account and free plan limit mean, and how Simmer differs: tasks found for you, a whole task back in one click, free, with no account.
 - [How to snooze a tab in Chrome until you need it](https://simmer.addobari.com/guides/snooze-tabs/): Chrome has no snooze button. Put a tab's link where you'll see it at the right time, or snooze it so it closes now and opens again this evening or next week.
 - [Pinned tabs gone in Chrome? How to keep them](https://simmer.addobari.com/guides/pinned-tabs/): Why pinned tabs vanish when Chrome closes, how to get them back now, and the one setting and one bookmark folder that keep them coming back.
+- [How to switch between projects in Chrome without losing tabs](https://simmer.addobari.com/guides/switch-between-projects/): Chrome has no workspaces. Give each project a window or a tab group, save a project's tabs as one folder when you stop, and reopen the whole set when you go back to it.
+- [Which Chrome tab is playing sound? Find it and mute it](https://simmer.addobari.com/guides/find-tab-playing-sound/): Sound coming from somewhere in forty tabs: find the tab with the speaker, jump to it from Chrome's media control, mute a site for good, and silence every tab at once.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

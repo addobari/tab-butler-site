@@ -5,8 +5,24 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Which Chrome tab is playing sound? Find it and mute it</title>
+    <link href="https://simmer.addobari.com/guides/find-tab-playing-sound/"/>
+    <id>https://simmer.addobari.com/guides/find-tab-playing-sound/</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Sound coming from somewhere in forty tabs: find the tab with the speaker, jump to it from Chrome&#x27;s media control, mute a site for good, and silence every tab at once.</summary>
+  </entry>
+  <entry>
+    <title>How to switch between projects in Chrome without losing tabs</title>
+    <link href="https://simmer.addobari.com/guides/switch-between-projects/"/>
+    <id>https://simmer.addobari.com/guides/switch-between-projects/</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>Chrome has no workspaces. Give each project a window or a tab group, save a project&#x27;s tabs as one folder when you stop, and reopen the whole set when you go back to it.</summary>
+  </entry>
   <entry>
     <title>Pinned tabs gone in Chrome? How to keep them</title>
     <link href="https://simmer.addobari.com/guides/pinned-tabs/"/>

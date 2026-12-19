@@ -1758,6 +1758,125 @@ No. Simmer never closes pinned tabs when it clears a window, never puts them to 
 
 ---
 
+# How to switch between projects in Chrome without losing tabs
+Source: https://simmer.addobari.com/guides/switch-between-projects/
+
+Updated 18 December 2026
+
+**Short answer.** Chrome has no workspaces, but a window for each project comes close: name each window, and switch between them as you would between apps. When you stop work on a project, press Ctrl+Shift+D (⌘+Shift+D on a Mac) to save every tab in its window as one bookmark folder, then close the window. To go back, right-click the folder and choose *Open all in new window*.
+
+## Why switching projects costs tabs
+
+Most people have three or four things going at once: a report, a client's site, the tax return, a course. Each one has its own tabs, and Chrome puts them all in one strip. When something urgent comes in, you open its tabs on top of the rest. By the end of the week you have forty tabs and no way to tell which belong to what, so closing any of them feels like losing part of a project.
+
+What helps is a boundary: each project's tabs kept together, so the one you're not working on can go out of sight as a set and come back as a set.
+
+## Does Chrome have workspaces?
+
+No. Chrome has no feature called workspaces. It has three things that do part of the job:
+- **Windows.** A window per project, each with a name. The best fit for a few projects you switch between every day.
+- **Tab groups.** A named, coloured group per project inside one window, which you can fold away. Good when the projects are small.
+- **Profiles.** Separate history, sign-ins and bookmarks. Right for work and home, too heavy for each project; [How to keep work and personal tabs apart](https://simmer.addobari.com/guides/work-and-personal-tabs/) covers them.
+
+## A window for each project
+- **Open a window for the project.** Press Ctrl+N (⌘+N on a Mac). To move tabs you already have into it, right-click a tab and choose *Move tab to another window*; [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/) has the rest.
+- **Name the window.** Right-click an empty part of its tab strip and choose *Name window*. Call it after the project: *Tax return*, *Client site*.
+- **Switch by name.** The name shows when you switch apps with Alt+Tab on Windows, and in Chrome's Window menu on a Mac, so you can go straight to the project you want.
+
+Open new tabs for a project in its own window. A link you follow opens in the window you're in, so the boundary mostly keeps itself.
+
+## A tab group for each project
+- **Start a group.** Right-click a tab and choose *Add tab to new group*. Type the project's name and press Enter.
+- **Add the rest.** Right-click each other tab, choose *Add tab to group* and pick the project.
+- **Fold the ones you aren't working on.** Click a group's name to collapse it to a coloured label; click again to open it out.
+
+A folded group's tabs are still open, so they can still use memory, and the group still sits in the strip. Past four or five projects, windows are easier to tell apart.
+
+## Put a project away, and bring it back
+
+Switching is only half of it. A project you won't touch until next week shouldn't stay open, but closing it shouldn't lose it either.
+- **Save the window's tabs.** In the project's window, press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome bookmarks every tab in the window into one new folder.
+- **Name the folder with your next step.** *Tax return: find the 2025 receipts* tells you where to start when you come back, which a list of links doesn't.
+- **Close the window.** Press Ctrl+Shift+W (⌘+Shift+W).
+- **Bring it back.** Open the bookmark manager with Ctrl+Shift+O (⌘+Option+B), right-click the folder and choose *Open all in new window*. Every tab opens together in a window of its own.
+
+Keep these folders in one place, such as a *Projects* folder on the bookmarks bar, and delete a project's folder once it's finished. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key above on one page.
+
+## Where Simmer fits
+
+The steps above work, but they depend on you sorting tabs as you open them and saving before you close. Simmer does the sorting. It reads your open tabs and lists the things you're in the middle of, by what opened what, by your tab groups and by comparing tab titles, so the tax return and the client site show up as two items even if their tabs are mixed in one window.
+
+When you switch, press Put away on the project you're leaving: its tabs are saved first, then close. Bring back on the one you're returning to reopens every tab of it, in its group. If Simmer has put a tab in the wrong project, move it, and Simmer remembers. Everything it does is listed under Recently with Undo, and nothing happens before you press Start.
+
+To be plain about the limits: Simmer doesn't sync, so a project put away on one computer comes back on that computer, and it works in Chrome on a computer only. What it saves stays in Chrome on your computer.
+
+## Questions
+### Does Chrome have workspaces?
+No. Chrome has no workspaces feature. The closest it comes is a named window for each project, a tab group for each project, or a separate profile for work and home.
+
+### How do I save a set of tabs for a project in Chrome?
+Put the project's tabs in one window and press Ctrl+Shift+D (⌘+Shift+D on a Mac). Chrome saves every tab in the window as one bookmark folder. Right-click the folder and choose Open all in new window to get them back.
+
+### How do I name a Chrome window?
+Right-click an empty part of the window's tab strip and choose Name window. The name shows when you switch apps, so you can tell project windows apart.
+
+### How do I switch between projects without closing tabs I still need?
+Save the project you're leaving as a bookmark folder before closing its window, or use an extension that saves a whole project and reopens it in one click, such as Simmer.
+
+
+---
+
+# Which Chrome tab is playing sound? Find it and mute it
+Source: https://simmer.addobari.com/guides/find-tab-playing-sound/
+
+Updated 19 December 2026
+
+**Short answer.** Look along the tab strip for a small speaker on a tab: that's the one playing sound. If you can't see it, click the *Media control* button at the top right of Chrome, next to the address bar; it shows what's playing and takes you to its tab. To silence it, right-click the tab and choose *Mute site*.
+
+## Why it's hard to find
+
+With a handful of tabs, the noisy one is easy to spot. With forty, each tab shrinks until it shows only an icon, and the tab playing sound may be in another window or behind a folded tab group. Common culprits: a video that started on its own further down a news page, a podcast you paused and a site that played the next one, a meeting tab that's still connected, an advert in a tab you opened an hour ago.
+
+## Find the tab
+- **Look for the speaker.** Chrome puts a small speaker on any tab that's playing sound. A speaker with a line through it means the tab is muted.
+- **Use Media control.** When a tab plays audio or video, a *Media control* button appears at the top right of Chrome, to the right of the address bar. Click it to see what's playing, pause it, or go back to the tab it's playing in.
+- **Check your other windows.** If the button isn't in this window, switch to your other Chrome windows and look there. Folded tab groups hide their tabs too: click a group's name to open it out.
+
+If the tab you want is somewhere in the pile and you only remember its name, [How to find a tab you lost in Chrome](https://simmer.addobari.com/guides/find-a-lost-tab/) covers searching every open tab.
+
+## Mute it
+- **Mute the site.** Right-click the tab and choose *Mute site*. Every tab from that site goes quiet, and Chrome remembers it, so the site stays muted next time you open it. Right-click again and choose *Unmute site* to undo it.
+- **Pause it instead.** If you only want quiet for now, pause it from *Media control*. The page keeps your place, and you can play it again from the same button.
+- **Close it.** If you don't need the page, close the tab with Ctrl+W (⌘+W on a Mac) once you're on it. Ctrl+Shift+T brings it back if you closed the wrong one.
+
+## Stop a site from playing sound
+
+To decide which sites may play sound at all, type chrome://settings/content/sound in the address bar, or open the ⋮ menu → Settings → *Privacy and security* → *Site settings* and find *Sound*. You can mute every site by default and allow the few you listen to, such as a music player and your video calls, or leave sound on and add the sites you never want to hear. For one site, click the icon to the left of its web address, choose *Site settings*, and change *Sound* there.
+
+A tab playing sound also stays awake: Chrome won't put it to sleep to save memory. A forgotten video in the background keeps using memory and processor until you close it, which is one reason [Chrome gets slow with too many tabs](https://simmer.addobari.com/guides/chrome-slow-too-many-tabs/).
+
+## Where Simmer fits
+
+Simmer's side panel lists your open tabs with a speaker beside any tab playing sound and a crossed-out speaker beside a muted one, so the noisy tab is a glance away instead of a hunt across windows. Click it to go there. *Mute all* in the side panel silences every tab playing sound at once, in every window, and *Unmute all* turns them back on.
+
+Simmer never puts away, closes or puts to sleep a tab while it's playing sound, so clearing a window won't cut off a call or the music you're listening to. Nothing happens before you press Start, everything it puts away is listed under Recently with Undo, and it works in Chrome on a computer only. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Questions
+### How do I find which tab is playing sound in Chrome?
+Look for a small speaker on a tab in the tab strip. If you can't see one, click the Media control button at the top right of Chrome, next to the address bar: it shows what's playing and takes you to its tab.
+
+### How do I mute a tab in Chrome?
+Right-click the tab and choose Mute site. Every tab from that site goes quiet, and it stays muted until you right-click a tab from it and choose Unmute site.
+
+### How do I stop websites from playing sound automatically?
+Open chrome://settings/content/sound. Mute every site by default and allow only the ones you listen to, or keep sound on and add the sites you never want to hear.
+
+### Can I mute all tabs at once in Chrome?
+Chrome has no single button for it; you mute one site at a time. Simmer's side panel has Mute all, which silences every tab playing sound in every window, and Unmute all to turn them back on.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
