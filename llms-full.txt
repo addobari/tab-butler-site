@@ -1877,6 +1877,63 @@ Chrome has no single button for it; you mute one site at a time. Simmer's side p
 
 ---
 
+# Off for the holidays? Save your work tabs first
+Source: https://simmer.addobari.com/guides/tabs-before-holidays/
+
+Updated 20 December 2026
+
+**Short answer.** Give each piece of work its own window, write your next step in the window's name, and press Ctrl+Shift+D (⌘+Shift+D on a Mac) to save its tabs as one bookmark folder. Then close the windows and quit Chrome yourself. When you're back, open one folder at a time with *Open all in new window*, starting with the one that matters most.
+
+## Why the last day before a break is risky for tabs
+
+Two weeks is long enough for a lot to happen to an open window. The computer restarts for a system update, Chrome updates itself on its next start, a battery runs flat, or someone at home borrows the laptop and closes everything. Even if every tab survives, you come back to forty of them and no memory of why the eleventh one mattered.
+
+The tabs are the easy part to keep. What gets lost over a break is the thought behind them: what you were checking, what you'd decided, what was next. Ten minutes on your last afternoon keeps both.
+
+## Before you leave
+- **Close what's finished.** Go through the tabs once. Anything done, read or no longer needed can close now; Ctrl+Shift+T (⌘+Shift+T on a Mac) brings back one you closed by mistake.
+- **Give each piece of work a window.** Right-click a tab, choose *Move tab to another window* and pick *New window*, then move the rest of that work's tabs into it. [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/) has the details.
+- **Write the next step in the window's name.** Right-click an empty part of the tab strip and choose *Name window*: *Budget: check Q4 numbers with Sam*. That sentence is the part you'd forget by January.
+- **Save each window as a folder.** In each window, press Ctrl+Shift+D (⌘+Shift+D). Chrome bookmarks every tab into one new folder; give it the same name as the window, and put the folders together in one called *After the break*.
+- **Quit Chrome yourself.** Use the ⋮ menu → *Exit* on Windows, or ⌘+Q on a Mac, rather than leaving it to a restart. If Chrome's On startup setting is *Continue where you left off*, your windows come back when you next open it, and the folders are there if they don't.
+
+The same steps work before any restart; [How to save all your Chrome tabs before you restart](https://simmer.addobari.com/guides/save-tabs-before-restart/) covers the startup setting in more detail.
+
+## Things to save as more than a tab
+- **Pages that may change or vanish.** An order confirmation, a booking or a job posting: press Ctrl+P (⌘+P) and choose *Save as PDF*, so you have a copy whatever the site does.
+- **Half-written forms.** A reopened tab often loses what you typed into a form. Copy the text into a note before you go.
+- **Pages behind a sign-in.** The link comes back, but you may have to sign in again after two weeks. Make sure you know the password before you leave.
+
+## When you're back
+
+Don't open everything at once. Forty tabs on your first morning is the pile you left, without the context. Open the bookmark manager with Ctrl+Shift+O (⌘+Option+B), read the folder names, and pick the one that matters most. Right-click it and choose *Open all in new window*. When that work is moving again, open the next.
+
+Some folders you won't need any more. Two weeks away is a good test: if a folder's name no longer means anything to you, delete it. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Where Simmer fits
+
+Simmer does the sorting and saving for you. It reads your open tabs and lists the things you're in the middle of, by what opened what, your tab groups and the tab titles, so you don't have to move tabs into windows first. On your last afternoon, press Put away on each one: its tabs are saved, then close. Each task waits in the side panel with its name, its tabs and when you left it.
+
+When you're back, press Bring back on the task you want first, and every tab of it reopens, in its group. The rest stay put away until you want them. You can also turn on automatic backups, which write a file to Downloads/Simmer, so a copy lives outside Chrome too.
+
+To be plain about the limits: Simmer doesn't sync, so a task put away on your work computer comes back on that computer, and it works in Chrome on a computer only. Everything it does is listed under Recently with Undo, and nothing happens before you press Start.
+
+## Questions
+### How do I save all my tabs before going on holiday?
+Put each piece of work in its own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac) in each one. Chrome saves every tab in the window as one bookmark folder. Then quit Chrome yourself before you leave.
+
+### Will my Chrome tabs still be there after two weeks?
+Usually, if Chrome is set to Continue where you left off. But a crash, a closed window or a changed setting can lose them, so save each window as a bookmark folder before you go.
+
+### How do I reopen a folder of saved tabs in Chrome?
+Open the bookmark manager with Ctrl+Shift+O (⌘+Option+B on a Mac), right-click the folder and choose Open all in new window.
+
+### How do I get back into work after a long break?
+Read the names of the folders or tasks you saved, open only the one that matters most, and open the next when that one is moving again. Delete any whose name no longer means anything.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

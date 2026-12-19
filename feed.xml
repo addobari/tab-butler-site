@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Off for the holidays? Save your work tabs first</title>
+    <link href="https://simmer.addobari.com/guides/tabs-before-holidays/"/>
+    <id>https://simmer.addobari.com/guides/tabs-before-holidays/</id>
+    <published>2026-12-20T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Before a long break: write the next step for each piece of work, save each window&#x27;s tabs as a folder, quit Chrome yourself, and open one thing at a time when you&#x27;re back.</summary>
+  </entry>
   <entry>
     <title>Which Chrome tab is playing sound? Find it and mute it</title>
     <link href="https://simmer.addobari.com/guides/find-tab-playing-sound/"/>
