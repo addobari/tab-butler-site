@@ -1934,6 +1934,64 @@ Read the names of the folders or tasks you saved, open only the one that matters
 
 ---
 
+# How to find a page you visited in Chrome last week
+Source: https://simmer.addobari.com/guides/find-page-in-history/
+
+Updated 21 December 2026
+
+**Short answer.** Press Ctrl+H (⌘+Y on a Mac) to open Chrome's History, and type a word you remember from the page's title or web address into the search bar at the top. You can also type @history and a space in the address bar, then the word. Chrome's History covers the last 90 days.
+
+## When you need this
+
+You read something last week, a recipe, a flat to rent, an answer to a work question, and now you need it again. The tab is long gone, Recently closed only reaches back so far, and you didn't bookmark it because you didn't know you'd want it. Chrome's History has almost certainly kept it; the trick is knowing what to search for.
+
+If you closed the tab only minutes ago, Ctrl+Shift+T is faster; [How to find a tab you lost in Chrome](https://simmer.addobari.com/guides/find-a-lost-tab/) covers that and searching the tabs you still have open.
+
+## Search your history
+- **Open History.** Press Ctrl+H (⌘+Y on a Mac), or open the ⋮ menu and choose *History*, then *History* again.
+- **Search for one word.** Type into the search bar at the top. Chrome matches the page's title and its web address, so the site's name works as well as a word from the headline: *rightmove*, *recipe*, *invoice*.
+- **Start broad, then narrow.** One distinctive word finds more than a phrase you half remember. If you get too many results, add a second word.
+
+Without leaving the page you're on, type @history in the address bar, press Space or Tab, and type your word; matching pages show as suggestions.
+
+## Browse by day, or by topic
+- **By date.** History lists pages newest first, under a heading for each day. If you know roughly when you saw it, clear the search bar and scroll to that day. It helps to remember what else you were doing: the page you want is often just above or below the one you remember.
+- **By group.** The *By group* tab gathers your browsing and searches into topics, such as everything around one search. When you find the right group, its ⋮ menu has *Open all in new tab group*, which brings the whole set back at once.
+
+## Pages from your other computer
+
+If you're signed in to Chrome and sync your history, History also lists pages you visited on your other devices, so a page from your work computer can turn up at home. If you don't sync history, each computer has only its own. [How to get your Chrome tabs onto another computer](https://simmer.addobari.com/guides/sync-tabs-between-computers/) covers what syncs and what doesn't.
+
+## When it isn't there
+- **It was more than 90 days ago.** Chrome's History lists the last 90 days. Older visits are gone from it.
+- **It was in an Incognito window.** Incognito isn't saved to History at all.
+- **The history was deleted.** Clearing browsing data removes it, and on a synced profile it goes from your other devices too.
+- **You're searching for the wrong words.** The title may not be what you remember. Try the site's name, or browse the day instead.
+
+When you find it this time, keep it: press Ctrl+D (⌘+D) to bookmark it, or print it to a PDF if the page might change. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Where Simmer fits
+
+History remembers that you visited a page, not why. A search for a flat turns up next to ninety other pages from the same week, with nothing to say which belonged to the move. Simmer keeps the why. It lists the things you're in the middle of, and when you put one away, its tabs are saved under the task's name, such as *Flat in Leeds*, before they close.
+
+To find something later, search from Simmer's side panel, or type sm and a space in the address bar: it looks through your open tabs, the tabs you put away and your bookmarks together, and Bring back reopens the whole task, not just one page. It doesn't search Chrome's history, and it works in Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I find a website I visited last week in Chrome?
+Press Ctrl+H (⌘+Y on a Mac) to open History and type a word from the page's title or the site's name into the search bar. Or clear the search and scroll to that day: History lists pages under a heading for each day.
+
+### Can I search Chrome history by date?
+There's no date picker, but History lists pages newest first under a heading for each day, so you can scroll to the day you want. Searching for a word first makes the list short enough to scan.
+
+### How far back does Chrome history go?
+Chrome's History lists the pages you visited in the last 90 days. Pages from Incognito windows and pages you deleted aren't in it.
+
+### Why can't I find a page in my Chrome history?
+It may be more than 90 days old, it may have been opened in Incognito, the history may have been cleared, or the page's title isn't what you remember. Try the site's name instead of a word from the headline.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
