@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Where is the reading list in Chrome? Find it and use it</title>
+    <link href="https://simmer.addobari.com/guides/chrome-reading-list/"/>
+    <id>https://simmer.addobari.com/guides/chrome-reading-list/</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Where Chrome keeps the reading list now, how to add a page, mark it read or remove it, keep a copy for offline, and stop the list from becoming another pile.</summary>
+  </entry>
   <entry>
     <title>How to find a page you visited in Chrome last week</title>
     <link href="https://simmer.addobari.com/guides/find-page-in-history/"/>

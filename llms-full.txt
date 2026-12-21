@@ -1992,6 +1992,63 @@ It may be more than 90 days old, it may have been opened in Incognito, the histo
 
 ---
 
+# Where is the reading list in Chrome? Find it and use it
+Source: https://simmer.addobari.com/guides/chrome-reading-list/
+
+Updated 22 December 2026
+
+**Short answer.** Chrome keeps the reading list in the side panel. Open the ⋮ menu, choose *Bookmarks and lists*, then *Reading list*, then *Show reading list*. To add a page, right-click its tab and choose *Add tab to reading list*.
+
+## Where it went
+
+If you remember a Reading list button at the right end of the bookmarks bar, newer versions of Chrome show the list in the side panel instead, the strip that opens down the right of the window. Nothing in it was lost when it moved. Open it from the ⋮ menu → *Bookmarks and lists* → *Reading list* → *Show reading list*.
+
+## Add a page
+- **From the tab.** Right-click the tab and choose *Add tab to reading list*. Then you can close the tab.
+- **From the menu.** On the page, open the ⋮ menu → *Bookmarks and lists* → *Reading list* → *Add tab to reading list*.
+- **From a link.** Right-click a link and add it straight to the list, without opening it first.
+
+## Read, mark and remove
+
+The list splits pages into *Unread* and *Read*. Click a page to open it. Point at one to see its buttons: mark it read when you're done, or remove it. In the side panel you can also reorder and edit what's there.
+
+Treat Read as finished. If something you read is worth keeping, bookmark it with Ctrl+D (⌘+D on a Mac), then remove it from the list, so the list holds only what you still mean to read.
+
+## Reading offline
+
+On a computer, the reading list keeps links, not copies, so a page in it still needs the internet. For a train or a flight, open the page while you're online, then use the ⋮ menu → *Cast, save and share* → *Save page as…*, or press Ctrl+S (⌘+S). The file opens in your browser without a connection. Printing to a PDF with Ctrl+P works too, and keeps the page as it looked that day.
+
+## When the list becomes another pile
+
+A reading list fills faster than anyone reads it. Each page is a small promise, and after a month there are sixty of them with no order and no reason attached. A few habits keep it useful:
+- **Only single articles.** The list is good for a piece you'll read once. A set of pages for one piece of work is better kept together: a bookmark folder or a saved window, as [How to save Chrome tabs for later](https://simmer.addobari.com/guides/save-tabs-for-later/) compares.
+- **A time to read.** Pick one slot a week, open the oldest unread page first, and read, keep or remove each.
+- **Clear it without guilt.** Anything still unread after a month you probably won't read. Remove it; if you ever need it, [Chrome's history](https://simmer.addobari.com/guides/find-page-in-history/) has it for 90 days.
+
+The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Where Simmer fits
+
+The reading list waits for you to remember it. Simmer brings things back to you. Right-click a tab and choose *Snooze this tab*: it closes now and opens again when you said, this evening or next week, so an article meets you at the time you'll read it. [How to snooze a tab in Chrome](https://simmer.addobari.com/guides/snooze-tabs/) covers the times you can pick.
+
+For pages that belong to a piece of work, Simmer puts the whole task away with its name and brings every tab back in one click. It works in Chrome on a computer only, nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### Where is the reading list in Chrome?
+In the side panel. Open the ⋮ menu, choose Bookmarks and lists, then Reading list, then Show reading list. Newer versions of Chrome no longer show it at the end of the bookmarks bar.
+
+### How do I add a page to my Chrome reading list?
+Right-click the page's tab and choose Add tab to reading list. You can also use the ⋮ menu → Bookmarks and lists → Reading list → Add tab to reading list.
+
+### Does Chrome's reading list work offline?
+Not on a computer: it keeps links, not copies. To read offline, save the page with Ctrl+S (⌘+S on a Mac) or print it to a PDF while you're online.
+
+### Reading list or bookmarks: which should I use?
+The reading list is for a single article you'll read once and then remove. Bookmarks are for pages you'll come back to, and a bookmark folder can hold a whole set of tabs for one piece of work.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
