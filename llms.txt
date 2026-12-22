@@ -56,6 +56,7 @@ Key facts:
 - [Off for the holidays? Save your work tabs first](https://simmer.addobari.com/guides/tabs-before-holidays/): Before a long break: write the next step for each piece of work, save each window's tabs as a folder, quit Chrome yourself, and open one thing at a time when you're back.
 - [How to find a page you visited in Chrome last week](https://simmer.addobari.com/guides/find-page-in-history/): Search Chrome's history by a word you remember, browse it by day or by topic, find pages from your other computer, and what to do when it isn't there.
 - [Where is the reading list in Chrome? Find it and use it](https://simmer.addobari.com/guides/chrome-reading-list/): Where Chrome keeps the reading list now, how to add a page, mark it read or remove it, keep a copy for offline, and stop the list from becoming another pile.
+- [Chrome keeps opening new tabs by itself? How to stop it](https://simmer.addobari.com/guides/chrome-opens-tabs-by-itself/): Tabs you didn't open: check site notifications and pop-up permissions, your startup pages and your extensions, and reset Chrome's settings if that fails.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

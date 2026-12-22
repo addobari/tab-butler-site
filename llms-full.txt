@@ -2049,6 +2049,63 @@ The reading list is for a single article you'll read once and then remove. Bookm
 
 ---
 
+# Chrome keeps opening new tabs by itself? How to stop it
+Source: https://simmer.addobari.com/guides/chrome-opens-tabs-by-itself/
+
+Updated 23 December 2026
+
+**Short answer.** Most often a site you once allowed to send notifications or pop-ups is opening them, or an extension is. Check chrome://settings/content/notifications and chrome://settings/content/popups and remove sites you don't recognise, then turn off any extension you didn't mean to install at chrome://extensions. If tabs still appear, use Chrome's *Reset settings*.
+
+## Which kind of tab is it?
+
+Look at the tab before you close it. Where it came from points to the cause:
+- **Adverts, prize pages or "click Allow" pages** that appear while you're browsing: usually a site with permission to send notifications or open pop-ups.
+- **The same pages every time Chrome starts:** your startup settings, which an extension or a program can change.
+- **A new tab on almost every click, on many sites:** usually an extension, or a program on the computer.
+- **Old tabs coming back when Chrome starts:** that's *Continue where you left off* doing its job, not a fault. [How to open the same pages every time Chrome starts](https://simmer.addobari.com/guides/chrome-start-up-settings/) explains the startup choices.
+
+## Take back notification and pop-up permissions
+- **Open notification settings.** Type chrome://settings/content/notifications in the address bar. In the list of sites allowed to send notifications, remove any you don't recognise or don't want: click ⋮ beside the site and choose *Remove* or *Block*.
+- **Open pop-up settings.** Type chrome://settings/content/popups. Make sure the default is that sites can't send pop-ups or use redirects, and remove any site you didn't mean to allow.
+- **Say no next time.** A page that asks you to click *Allow* to watch a video or prove you're not a robot is asking for notification permission. Click *Block*.
+
+## Check your startup pages
+
+Open the ⋮ menu → *Settings* → *On startup*. If *Open a specific page or set of pages* lists pages you didn't add, remove them, or choose *Open the New Tab page* or *Continue where you left off*. If the setting changes back by itself, an extension or a program is changing it: go on to the next step.
+
+## Turn off extensions you don't trust
+- **Open the extensions page.** Type chrome://extensions, or use the ⋮ menu → *Extensions* → *Manage extensions*.
+- **Turn them all off.** Switch off every extension, then browse for a while. If the tabs stop, one of them was the cause.
+- **Turn them back on one at a time.** When the tabs start again, the last one you turned on is the cause. Click *Remove* on it, and on any extension you don't remember installing.
+
+## If tabs still open: reset Chrome and check the computer
+- **Reset Chrome's settings.** Open the ⋮ menu → *Settings* → *Reset settings* → *Restore settings to their original defaults*, and confirm with *Reset settings*. This puts your search engine, homepage and startup tabs, new tab page, pinned tabs and site permissions back to the defaults, turns off your extensions and clears cookies, so you'll need to sign in to sites again. If you're signed in to Chrome, it does this on every computer you're signed in on. Your bookmarks and saved passwords stay. Afterwards, turn back on only the extensions you trust.
+- **Look for a program you didn't install.** On Windows, open Settings → *Apps* → *Installed apps*; on a Mac, open the Applications folder in Finder. Uninstall anything you don't recognise, especially something that arrived around the time the tabs started.
+
+Close the unwanted tabs as you go with Ctrl+W (⌘+W on a Mac). If you close one of yours by mistake, Ctrl+Shift+T (⌘+Shift+T) brings it back. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Where Simmer fits
+
+Simmer is an extension too, so it's fair to ask what it opens. It opens tabs when you press Bring back on a task, or at the time you chose for a tab you snoozed. The one page it opens on its own is its morning page: at most once a day, only when something you put away is waiting, and it has a *Don't open this each morning* link to turn it off. It doesn't change your startup pages or your search engine, and it never asks for notification or pop-up permission. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+Once the stray tabs have stopped, Simmer helps with the ones you opened on purpose: its side panel lists the things you're in the middle of, so a tab that belongs to none of them stands out. It works in Chrome on a computer only.
+
+## Questions
+### Why does Chrome keep opening new tabs by itself?
+Usually a site you allowed to send notifications or pop-ups, an extension, or a program on your computer. Check chrome://settings/content/notifications and chrome://settings/content/popups, then turn your extensions off and back on one at a time to find the cause.
+
+### How do I stop pop-up tabs in Chrome?
+Open chrome://settings/content/popups, set the default so sites can't send pop-ups or use redirects, and remove any site you didn't mean to allow.
+
+### Why does Chrome open old tabs when it starts?
+Chrome's On startup setting is probably Continue where you left off. Choose Open the New Tab page instead in Settings → On startup if you'd rather start fresh.
+
+### Will resetting Chrome delete my bookmarks?
+No. Google says bookmarks and saved passwords aren't deleted or changed. Reset settings restores your search engine, startup and new tab pages, pinned tabs and site permissions, turns off extensions and clears cookies.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
