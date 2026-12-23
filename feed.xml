@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Screen sharing with too many tabs open? Share just one</title>
+    <link href="https://simmer.addobari.com/guides/screen-share-tabs/"/>
+    <id>https://simmer.addobari.com/guides/screen-share-tabs/</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Before a call: share one tab instead of the whole window, open a clean window for what you&#x27;ll show, and keep your other tabs, bookmarks and notifications off screen.</summary>
+  </entry>
   <entry>
     <title>Chrome keeps opening new tabs by itself? How to stop it</title>
     <link href="https://simmer.addobari.com/guides/chrome-opens-tabs-by-itself/"/>

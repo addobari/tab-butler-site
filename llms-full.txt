@@ -2106,6 +2106,55 @@ No. Google says bookmarks and saved passwords aren't deleted or changed. Reset s
 
 ---
 
+# Screen sharing with too many tabs open? Share just one
+Source: https://simmer.addobari.com/guides/screen-share-tabs/
+
+Updated 24 December 2026
+
+**Short answer.** When the call asks what to share, choose a single tab instead of a window or your entire screen. People then see only that page: not your other tabs, their titles, your bookmarks bar or your notifications. If you need to show more than one page, open a new window with Ctrl+N (⌘+N on a Mac), put only those pages in it, and share that window.
+
+## What people see, by what you share
+
+When a call in Chrome asks to share your screen, Chrome shows a picker with three choices: a Chrome tab, a window, or your entire screen. They show very different things.
+- **A tab:** only the page in that tab. Your tab strip, the address bar, the bookmarks bar and your other windows stay private. Chrome also offers to share the tab's sound, which is what you want for a video.
+- **A window:** the whole Chrome window, including every tab title in its strip and the bookmarks bar.
+- **Your entire screen:** everything, including other apps and any notification that pops up while you share.
+
+With forty tabs open, sharing a window shows forty titles: the job you're applying for, the gift you're buying, the doctor you looked up. A tab shows one page.
+
+## Before the call
+- **Open a clean window.** Press Ctrl+N (⌘+N) and open only what you'll show. To bring tabs you already have, right-click each one, choose *Move tab to another window* and pick the new window. [How to move tabs between Chrome windows](https://simmer.addobari.com/guides/move-tabs-between-windows/) has the details.
+- **Hide the bookmarks bar.** Press Ctrl+Shift+B (⌘+Shift+B) in case you end up sharing the window. Press it again after the call.
+- **Check what the address bar suggests.** As you type, Chrome suggests pages from your history. If you'll type addresses while sharing a window or screen, open the pages before the call instead.
+- **For a presentation you give often, use a separate profile.** A Chrome profile has its own tabs, bookmarks and history, so nothing of yours shows. [How to keep work and personal tabs apart in Chrome](https://simmer.addobari.com/guides/work-and-personal-tabs/) shows how to add one.
+
+## While you share
+- **Switch what you share.** Some calling sites let you change the shared tab without stopping: Chrome then shows a *Share this tab instead* button on the tab you're looking at. Otherwise, stop sharing and share again.
+- **Stop when you're done.** Use the stop button the call or Chrome shows. A shared tab stays shared until you stop it, even when you go to another tab.
+- **Keep the call tab where you can find it.** With a pile of tabs, the call itself gets lost. Ctrl+Shift+A (⌘+Shift+A) searches every open tab by name. The [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet has every key on this page.
+
+## Where Simmer fits
+
+The cleanest window is one with nothing else in it. Before a call, open Simmer's side panel and press Put away on the things you aren't showing: their tabs are saved, then close, so even a shared window or screen shows only what's left. After the call, press Bring back and every tab of that task reopens together.
+
+Pin the call's tab first (right-click it and choose *Pin*): Simmer never puts away a pinned tab or a tab playing sound, so the call stays open while you clear the rest. Nothing happens before you press Start, everything it puts away is listed under Recently with Undo, and it works in Chrome on a computer only.
+
+## Questions
+### How do I share only one tab in Chrome?
+When the call asks what to share, pick the Chrome tab option in the picker and choose the tab. People see only that page, not your other tabs or bookmarks.
+
+### Can people see my other tabs when I share my screen?
+If you share a window or your entire screen, yes: they see every tab title in the window's tab strip and the bookmarks bar. If you share a single tab, they see only that page.
+
+### How do I share a tab with sound in Chrome?
+Share a Chrome tab rather than a window or the screen, and leave the option to share the tab's audio turned on in the picker.
+
+### How do I hide my bookmarks bar when screen sharing?
+Press Ctrl+Shift+B (⌘+Shift+B on a Mac) before you share, and again afterwards to bring it back. Sharing a single tab hides it anyway.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
