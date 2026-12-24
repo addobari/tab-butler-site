@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>New computer? How to move Chrome and your open tabs to it</title>
+    <link href="https://simmer.addobari.com/guides/move-chrome-to-new-computer/"/>
+    <id>https://simmer.addobari.com/guides/move-chrome-to-new-computer/</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Move bookmarks, passwords, extensions and the tabs you have open to a new laptop, with a Google account or with files, and what to check before you wipe the old one.</summary>
+  </entry>
   <entry>
     <title>Screen sharing with too many tabs open? Share just one</title>
     <link href="https://simmer.addobari.com/guides/screen-share-tabs/"/>

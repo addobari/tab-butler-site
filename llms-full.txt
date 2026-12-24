@@ -2155,6 +2155,71 @@ Press Ctrl+Shift+B (⌘+Shift+B on a Mac) before you share, and again afterwards
 
 ---
 
+# New computer? How to move Chrome and your open tabs to it
+Source: https://simmer.addobari.com/guides/move-chrome-to-new-computer/
+
+Updated 25 December 2026
+
+**Short answer.** Sign in to Chrome with the same Google Account on both computers: your bookmarks, passwords, extensions and settings come across by themselves. Open tabs need one more step. On the old computer, save each window with Ctrl+Shift+D (⌘+Shift+D on a Mac), and its tabs arrive with your bookmarks. Without an account, move two files instead: your bookmarks and your passwords.
+
+## First, save the tabs you have open
+
+Bookmarks are easy to move. The forty tabs open on the old computer are what people lose, so start there, while it still works.
+- **Close what's finished.** A new computer is a good moment to leave old tabs behind.
+- **Save each window as a folder.** Press Ctrl+Shift+D (⌘+Shift+D on a Mac) in each window and name the folder after what the tabs are for, such as "Tax return" or "Kitchen".
+- **Finish anything half typed.** A bookmark keeps the page's address. It doesn't keep a form you were filling in or a draft you hadn't saved.
+
+The folders now travel with your bookmarks, whichever way you move them.
+
+## Move everything with a Google Account
+- **Check the old computer.** Open the ⋮ menu → *Settings* → *You and Google* and make sure you're signed in. Click your account name to see what's being saved to your account, and turn on what you want to take with you.
+- **Sign in on the new one.** Install Chrome, open it and sign in with the same account. Your bookmarks, reading list, passwords, extensions and settings start to arrive.
+- **Turn on *History and tabs* on both.** It's on the same page, under your account name. The tabs open on the old computer then show in the new one's History, under *Tabs from other devices*.
+- **Open your folders.** In the bookmark manager, right-click each folder you saved and open all its bookmarks.
+
+If you'll keep using both computers, [how to get your Chrome tabs onto another computer](https://simmer.addobari.com/guides/sync-tabs-between-computers/) covers the day-to-day version.
+
+## Move it without signing in
+- **Export your bookmarks.** Open the ⋮ menu → *Bookmarks and lists* → *Bookmark manager*, then the manager's own ⋮ menu → *Export bookmarks*. Chrome saves one HTML file, with the window folders you just made inside it.
+- **Export your passwords, if Chrome keeps them.** Open the ⋮ menu → *Passwords and autofill* → *Google Password Manager* → *Settings*, and under *Export passwords* choose *Download file*.
+- **Write down your extensions.** Open chrome://extensions and note the ones you use. You'll add them again from the Chrome Web Store.
+- **Carry the files across** on a USB stick. Don't email the password file: anyone who opens it can read every password in it.
+- **Import them on the new computer.** For bookmarks, open the ⋮ menu → *Bookmarks and lists* → *Import bookmarks and settings* and choose the HTML file. For passwords, go back to Google Password Manager's *Settings* and choose *Select file* under *Import passwords*.
+- **Delete the password file** from both computers and the USB stick, and empty the trash.
+
+Only a handful of tabs to move? Send yourself the links and paste them into [Open many links at once](https://simmer.addobari.com/tools/open-links/) on the new computer. It opens them all as tabs, and nothing you paste leaves the page.
+
+## What doesn't come across
+- **What an extension saved.** Chrome reinstalls the extension, but many keep their data only on the computer where it was made: saved sessions, notes, lists. Open each one you rely on and look for an export or backup in its settings before you let the old computer go.
+- **Being signed in to websites.** Expect to sign in again, and keep your phone or security key near for the second step.
+- **Downloads.** They're ordinary files in your Downloads folder. Copy them like any others.
+
+## Before you wipe the old computer
+
+Use the new one for a few days first. Open a folder of saved tabs, sign in somewhere with a saved password, and check that your newest bookmark is there. Once a computer is erased, anything that was only on it is gone.
+
+## Where Simmer fits
+
+Simmer reads your open tabs and names the things you're in the middle of, so you can put each one away, saved first, and bring every tab of it back in one click. We make Simmer, so here's the plain version of how it moves: it has no sync, and what it saves stays on the computer where you saved it. Signing in to Chrome won't bring it over.
+
+A file will. On the old computer, open Simmer's Settings and press *Export everything*. On the new one, add Simmer, press Start, then choose that file under *Import a backup*. The tabs you put away and the ones you snoozed are added to what's there, and nothing is replaced unless you tick *Also replace settings*. Put away what's open before you export, because the file holds what Simmer saved, not every tab open that minute. Simmer works in Chrome on a computer only.
+
+## Questions
+### How do I transfer Chrome to a new computer?
+Sign in to Chrome with the same Google Account on both computers. Bookmarks, passwords, extensions and settings come across. Save each window of open tabs as a bookmark folder first with Ctrl+Shift+D (⌘+Shift+D on a Mac), so those come too.
+
+### How do I move my open Chrome tabs to a new laptop?
+In each window on the old laptop, press Ctrl+Shift+D (⌘+Shift+D on a Mac) to save its tabs as a bookmark folder. Once your bookmarks are on the new laptop, right-click the folder and open them all.
+
+### Can I move Chrome bookmarks and passwords without a Google Account?
+Yes. Export bookmarks from the bookmark manager and passwords from Google Password Manager's settings, carry the two files over, and import them in Chrome on the new computer. Delete the password file afterwards, because anyone can read it.
+
+### Do Chrome extensions transfer to a new computer?
+If you're signed in, Chrome can bring your extensions over, but often not what they saved. Export each extension's data on the old computer. In Simmer, use Export everything in Settings, then Import a backup on the new one.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
