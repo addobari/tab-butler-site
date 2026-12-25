@@ -2220,6 +2220,65 @@ If you're signed in, Chrome can bring your extensions over, but often not what t
 
 ---
 
+# How to open your phone's Chrome tabs on your computer
+Source: https://simmer.addobari.com/guides/phone-tabs-on-computer/
+
+Updated 26 December 2026
+
+**Short answer.** Sign in to Chrome with the same Google Account on your phone and your computer, and turn on *History and tabs* on both. Then, on the computer, press Ctrl+H (⌘+Y on a Mac) and click *Tabs from other devices*: your phone is listed with the tabs open on it. For a single page, use *Share* → *Send to your devices* on the phone instead.
+
+## See every tab open on your phone
+- **Check the phone.** In Chrome, tap the ⋮ or ⋯ menu → *Settings*, then your account name at the top. Turn on *History and tabs*. If you see a sign-in button instead of your name, sign in first.
+- **Check the computer.** Open the ⋮ menu → *Settings* → *You and Google*, click your account name, and turn on *History and tabs* there too. It has to be the same account.
+- **Open the list.** Press Ctrl+H (⌘+Y on a Mac) and click *Tabs from other devices*, or type chrome://history/syncedTabs in the address bar.
+- **Click a tab.** It opens on the computer. The phone keeps its own copy, so close that one yourself when you no longer need it.
+
+## Send one page to the computer
+
+When you're reading something on the phone and want the bigger screen, send only that page. Tap *Share*, choose *Send to your devices*, and pick your computer. Both need to be signed in to Chrome with the same account. It works the other way too: on the computer, right-click the page and choose *Send to your devices*.
+
+## Move a whole set of tabs
+
+Clicking tabs one by one is slow when there are thirty. Send them across together:
+- **On Android, bookmark them.** Open the tab switcher, tap ⋮ → *Select tabs*, tick the ones you want, then tap ⋮ → *Bookmark tabs*. If your bookmarks are saved to your account, they arrive in the computer's bookmark manager, Ctrl+Shift+O (⌘+Option+B on a Mac).
+- **On an iPhone, or on Android, group them.** Put the tabs in a tab group and name it. Chrome saves tab groups and keeps them the same on every device signed in to your account.
+- **Without signing in, send the links.** Paste them into an email or a note to yourself. On the computer, copy the whole message into [Open many links at once](https://simmer.addobari.com/tools/open-links/): it finds the links and opens them as tabs, and nothing you paste leaves the page.
+
+## If your phone's tabs don't show
+- **Two accounts.** The most common cause. Compare the email address under Settings on the phone and on the computer. If your computer has more than one Chrome profile, look in the one that uses the phone's account.
+- ***History and tabs* is off** on one of them. It has to be on in both places.
+- **The phone hasn't caught up.** Open Chrome on the phone, with an internet connection, and give it a minute. Then reload the page on the computer.
+- **The tabs are in another browser.** Only tabs open in Chrome on the phone are listed. Pages open in Safari, or inside another app, aren't.
+- **They're Incognito tabs.** Chrome doesn't save those to your account.
+
+On a computer you share, remember this works for everyone who uses your Chrome profile: they can see what's open on your phone. Give each person a profile, as in [how to keep work and personal tabs apart](https://simmer.addobari.com/guides/work-and-personal-tabs/).
+
+## Then clear the phone
+
+Phone tabs pile up because each one is a thing you meant to do at a desk. Once a set is on the computer, close it on the phone, so the next time you look only new things are there. For two computers rather than a phone, see [how to get your Chrome tabs onto another computer](https://simmer.addobari.com/guides/sync-tabs-between-computers/).
+
+## Where Simmer fits
+
+Simmer doesn't run on phones and has no sync, so it can't fetch the tabs for you. It helps once they're open on the computer. Thirty tabs from a phone are usually four or five things: a trip, a present, an article for work. Simmer reads your open tabs and names those things, so you can put away the ones you aren't doing now, saved first, and bring every tab of one back in a click.
+
+It's a free extension for Chrome on a computer, with no account. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I see my phone's open tabs on my computer?
+Sign in to Chrome with the same Google Account on both and turn on History and tabs. On the computer, press Ctrl+H (⌘+Y on a Mac) and click Tabs from other devices.
+
+### How do I send a tab from my phone to my computer?
+In Chrome on the phone, tap Share, then Send to your devices, and pick your computer. Both have to be signed in to Chrome with the same Google Account.
+
+### Why aren't my phone's tabs showing on my computer?
+Usually the phone and the computer use different accounts, or History and tabs is off on one of them. Tabs open in another browser, such as Safari, and Incognito tabs never show.
+
+### Can I move all my phone tabs to my computer at once?
+On Android, use Select tabs in the tab switcher and bookmark them together, then open the bookmarks on the computer. On an iPhone, put them in a tab group, which Chrome keeps the same on devices signed in to your account.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

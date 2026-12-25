@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to open your phone&#x27;s Chrome tabs on your computer</title>
+    <link href="https://simmer.addobari.com/guides/phone-tabs-on-computer/"/>
+    <id>https://simmer.addobari.com/guides/phone-tabs-on-computer/</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>See the tabs open on your phone from your computer, send one page across, move a whole set as a bookmark folder or a tab group, and what to check when nothing shows.</summary>
+  </entry>
   <entry>
     <title>New computer? How to move Chrome and your open tabs to it</title>
     <link href="https://simmer.addobari.com/guides/move-chrome-to-new-computer/"/>
