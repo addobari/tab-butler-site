@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Chrome tab frozen and won&#x27;t close? End just that tab</title>
+    <link href="https://simmer.addobari.com/guides/chrome-tab-frozen/"/>
+    <id>https://simmer.addobari.com/guides/chrome-tab-frozen/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Stop one stuck tab from Chrome&#x27;s own Task Manager without closing the rest, restart Chrome with your tabs if everything is frozen, and find out why it keeps happening.</summary>
+  </entry>
   <entry>
     <title>How to open your phone&#x27;s Chrome tabs on your computer</title>
     <link href="https://simmer.addobari.com/guides/phone-tabs-on-computer/"/>

@@ -2279,6 +2279,59 @@ On Android, use Select tabs in the tab switcher and bookmark them together, then
 
 ---
 
+# Chrome tab frozen and won't close? End just that tab
+Source: https://simmer.addobari.com/guides/chrome-tab-frozen/
+
+Updated 27 December 2026
+
+**Short answer.** Open Chrome's own Task Manager: press Shift+Esc on Windows, or choose ⋮ → *More tools* → *Task manager* on any computer. Select the frozen tab by its title and press *End process*. Only that page stops, along with any other tabs sharing its process. The rest of Chrome keeps going, and you can then close the tab or reload it.
+
+## End the one tab that's stuck
+- **Give it half a minute.** A heavy page can stop answering while it works, then recover. If Chrome shows a *Page Unresponsive* box, *Wait* gives it more time and *Exit page* stops it.
+- **Take a screenshot** if you had typed something and can still see it. Ending the page can lose anything you hadn't sent or saved.
+- **Open Chrome's Task Manager.** If the ⋮ menu won't open from the stuck tab, switch to another tab or press Ctrl+N (⌘+N on a Mac) for a new window, and open it from there.
+- **Select the tab and press *End process*.** Tabs are listed by page title. If several rows light up together, they share a process, often because they're from the same site, and all of them will stop.
+- **Close it, or reload it.** A stopped page may show *Aw, Snap!* in place of its content. That's expected: press *Reload* to try the page again, or close the tab as usual.
+
+## If the tab isn't frozen but still won't close
+
+Look for a small box asking whether to leave the site. Pages with an unsent form or an unsaved document can ask before they close, and the tab stays until you answer. Choose *Cancel* to go back and save, or *Leave* to close it and drop the changes. If the box is in another window, it's easy to miss.
+
+## If all of Chrome is frozen
+- **If the address bar still works, restart from there.** Type chrome://restart and press Enter. Chrome quits and opens again with your windows and tabs. Incognito windows don't come back.
+- **If nothing answers, force it to quit.** On Windows, press Ctrl+Shift+Esc, select Google Chrome and choose *End task*. On a Mac, press ⌘+Option+Esc, select Google Chrome and choose *Force Quit*.
+- **Get your tabs back.** Open Chrome and press *Restore* if it offers to, or press Ctrl+Shift+T (⌘+Shift+T on a Mac). Do this before you open anything else. If they don't return, see [how to get tabs back after a restart](https://simmer.addobari.com/guides/chrome-lost-tabs-after-restart/).
+
+These shortcuts are worth knowing before you need them. The [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) fits on one page you can print.
+
+## If it keeps happening
+- **Always the same site?** Open it in an Incognito window, where extensions are off unless you've allowed them. If it works there, turn your extensions off one at a time at chrome://extensions to find the cause. If it freezes there too, the trouble is probably the site.
+- **Different sites each time?** The computer may be short of memory. Close other tabs and programs, then try the page again. [What your tabs cost in memory](https://simmer.addobari.com/guides/chrome-memory-tabs/) shows how to find the big ones.
+- **Pages turn white or video sticks?** In Settings → *System*, turn off *Use graphics acceleration when available* and relaunch Chrome. If nothing changes, turn it back on.
+- **Chrome is waiting for an update?** Open ⋮ → *Help* → *About Google Chrome* and install it.
+
+## Where Simmer fits
+
+Simmer can't unfreeze a page or save what you'd typed in it, and it doesn't take snapshots of your windows in case Chrome crashes. What it changes is how much is open when something sticks. It reads your open tabs and names the things you're in the middle of, so you can put away the ones you aren't doing now. Their tabs are saved first, then closed, and one click brings every tab of one back.
+
+With four tabs open instead of sixty, a forced restart puts far less at risk. Simmer is free, with no account, for Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I close a Chrome tab that is frozen?
+Open Chrome's Task Manager with Shift+Esc on Windows, or ⋮ → More tools → Task manager on any computer. Select the tab and press End process, then close it as usual.
+
+### What does Page Unresponsive mean in Chrome?
+The page has stopped answering, usually because it's busy or stuck. Wait gives it more time. Exit page stops it, and anything you hadn't saved on that page can be lost.
+
+### Will I lose my other tabs if I end a frozen one?
+No. End process stops that page and any tabs that share its process, often ones from the same site. Those tabs stay in the strip and can be reloaded. The others aren't affected.
+
+### How do I restart Chrome without losing my tabs?
+Type chrome://restart in the address bar and press Enter. Chrome quits and opens again with your windows and tabs, except Incognito ones. Save anything you've typed first.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
