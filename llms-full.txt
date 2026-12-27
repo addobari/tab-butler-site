@@ -1217,6 +1217,8 @@ Keep the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-sho
 - **Collapse groups you aren't using.** Put tabs that belong together into a tab group, then click the group's name to fold it down to a single label.
 - **Close the duplicates.** Search results you've finished with, the second copy of the same page, sign-in pages: these are most of a long strip.
 
+Chrome can also list your tabs down the side, where every title has room. That takes some of the page's width, so on a small screen collapse the list when you aren't using it: [how to turn on vertical tabs](https://simmer.addobari.com/guides/chrome-vertical-tabs/).
+
 ## Give the page more room
 - **Hide the bookmarks bar** with Ctrl+Shift+B (⌘+Shift+B on a Mac); the same keys bring it back.
 - **Zoom out a step** with Ctrl and minus (⌘ and minus); Ctrl+0 (⌘+0) resets it.
@@ -1234,7 +1236,7 @@ To be plain about it: Simmer doesn't sync to other computers, and it works in Ch
 
 ## Questions
 ### How do I see more tabs on a small screen in Chrome?
-You can't make the titles fit, so stop needing them: press Ctrl+Shift+A (⌘+Shift+A on a Mac) to search tabs by name, pin the tabs you keep open all day, and collapse tab groups you aren't using.
+Pin the tabs you keep open all day, collapse tab groups you aren't using, and press Ctrl+Shift+A (⌘+Shift+A on a Mac) to search the rest by name. To read every title, right-click the tab strip and choose Show Tabs Vertically: the tabs move to the side, which takes some of the page's width.
 
 ### How do I find a tab when I can't read the titles?
 Press Ctrl+Shift+A (⌘+Shift+A on a Mac) and type a word from the title or address. Chrome lists matching tabs from every window; press Enter to switch.
@@ -2328,6 +2330,66 @@ No. End process stops that page and any tabs that share its process, often ones 
 
 ### How do I restart Chrome without losing my tabs?
 Type chrome://restart in the address bar and press Enter. Chrome quits and opens again with your windows and tabs, except Incognito ones. Save anything you've typed first.
+
+
+---
+
+# How to turn on vertical tabs in Chrome, or turn them off
+Source: https://simmer.addobari.com/guides/chrome-vertical-tabs/
+
+Updated 28 December 2026
+
+**Short answer.** Right-click an empty part of the tab strip and choose *Show Tabs Vertically*. Your tabs move from the top of the window to a list down the side, where each one has room for its title. To go back, right-click the strip again and choose *Show Tabs Horizontally*. The same choice is in Settings → *Appearance*, under *Tab position*.
+
+## Move your tabs to the side
+- **Right-click the tab strip.** Use the empty space after your last tab. If the strip is so full that there's no space left, right-click any tab instead. Right-clicking the web page opens a different menu.
+- **Choose *Show Tabs Vertically*.** The tabs you have open move to the side. Nothing closes.
+- **Set the width.** Drag the edge of the strip until the titles are long enough to tell apart.
+
+If you'd rather use a menu, open ⋮ → *Settings* → *Appearance* and set *Tab position* to *Vertical*.
+
+## Put them back on top
+
+If your tabs turned up on the left and you didn't want them there, right-click an empty part of that strip and choose *Show Tabs Horizontally*, or set *Tab position* to *Horizontal* in the same settings. Your tabs stay open when you switch, so you can try each layout for a day.
+
+## If the strip takes too much room
+- **Collapse it.** The strip can shrink to a narrow column of icons. Hover over a tab in that view to see its full title.
+- **Stop it opening when you pass over it.** Right-click the button that collapses the strip, and turn *Expand Collapsed Tabs by Hovering* on or off.
+- **Fold the groups you aren't using.** Click a tab group's name to hide its tabs until you want them.
+
+## If you don't see the option
+- **Chrome is out of date.** Google began rolling vertical tabs out in April 2026. Open ⋮ → *Help* → *About Google Chrome*, let it update, and relaunch.
+- **You're on a phone.** These steps are for Chrome on a computer.
+- **Work or school looks after your Chrome.** Some settings may be fixed for you. Type chrome://management in the address bar to see whether your browser is managed.
+
+## Which layout suits you
+
+A web page usually has width to spare on a big monitor, and a list down the side uses it well. It helps most when you keep more than a dozen tabs open, because a strip along the top cuts every title short. On a small laptop with a few tabs, the top is often better: the page keeps its full width. [Making room on a small screen](https://simmer.addobari.com/guides/tabs-on-a-small-laptop/) has other ways to do that.
+
+Either way, the keyboard is quicker than looking. Ctrl+Shift+A (⌘+Shift+A on a Mac) searches every open tab by name, and the [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) has the rest on one page.
+
+## What a longer list doesn't fix
+
+Vertical tabs make sixty tabs readable. They're still sixty tabs: they use the same memory, and you still have to remember what each one was for. Once you can read the titles, go down the list and close what's finished. What's left is usually a handful of things you're in the middle of, and [why tabs pile up](https://simmer.addobari.com/guides/why-tabs-pile-up/) explains why those are hard to close.
+
+## Where Simmer fits
+
+Simmer doesn't change where Chrome puts your tabs, and it works with either layout. It shortens the list. It reads your open tabs and names the things you're in the middle of, so you can put away the ones you aren't doing now. Their tabs are saved first, then closed, and one click brings every tab of one back.
+
+Simmer opens in Chrome's side panel, which takes some width of its own. With vertical tabs on, collapse the strip or close the panel once you've chosen what to work on. It's free, with no account, for Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I get vertical tabs in Chrome?
+Right-click an empty part of the tab strip and choose Show Tabs Vertically, or open Settings, then Appearance, and set Tab position to Vertical. If the option isn't there, update Chrome and relaunch it.
+
+### How do I move my Chrome tabs back to the top?
+Right-click an empty part of the strip at the side and choose Show Tabs Horizontally. You can also set Tab position to Horizontal in Settings, under Appearance. Your tabs stay open.
+
+### Do vertical tabs use less memory?
+No. The same tabs are open, only listed in a different place. To free memory, close tabs you aren't using or let Chrome's Memory Saver put them to sleep.
+
+### Do I need an extension for vertical tabs in Chrome?
+No. Vertical tabs are built into Chrome on a computer, and Google began rolling them out in April 2026. An up-to-date Chrome has the setting under Appearance.
 
 
 ---

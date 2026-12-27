@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to turn on vertical tabs in Chrome, or turn them off</title>
+    <link href="https://simmer.addobari.com/guides/chrome-vertical-tabs/"/>
+    <id>https://simmer.addobari.com/guides/chrome-vertical-tabs/</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>Tabs too small to read? Move them to the side of the window so every title shows, make the strip narrower or wider, and put them back on top if it isn&#x27;t for you.</summary>
+  </entry>
   <entry>
     <title>Chrome tab frozen and won&#x27;t close? End just that tab</title>
     <link href="https://simmer.addobari.com/guides/chrome-tab-frozen/"/>
