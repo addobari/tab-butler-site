@@ -2394,6 +2394,69 @@ No. Vertical tabs are built into Chrome on a computer, and Google began rolling 
 
 ---
 
+# Chrome tabs disappeared from the top? How to get them back
+Source: https://simmer.addobari.com/guides/chrome-tab-bar-missing/
+
+Updated 29 December 2026
+
+**Short answer.** Chrome is probably in full screen, which hides the tabs and the address bar. Your tabs are still open. On Windows or Linux, press F11. On a Mac, press Ctrl+⌘+F. On a Chromebook, press the full screen key in the top row. The bar comes back with every tab where you left it.
+
+## Check that your tabs are still open
+
+Press Ctrl+Tab, on any computer. If the page changes to another one you had open, nothing is lost and only the bar is hidden. If you see the same page each time, this window has one tab, and the others may be in another window or closed. In that case, go to [how to reopen a closed window](https://simmer.addobari.com/guides/reopen-closed-window/).
+
+## Leave full screen
+- **Windows and Linux:** press F11. On many laptops the top row controls sound and brightness, so hold Fn and press F11.
+- **Mac:** press Ctrl+⌘+F. Or move the pointer to the top of the screen, wait for the menu bar, and click the green button at the top left of the window.
+- **Chromebook:** press the full screen key in the top row of the keyboard, where F4 would be.
+- **If the keys do nothing:** press and hold Esc. If a video or a game filled the screen, one press of Esc is usually enough.
+
+It's easy to get here by accident. F11 sits near keys you use all day, and on a Mac the green button looks like it should only make the window bigger.
+
+## Keep full screen on a Mac, with the tabs showing
+
+On a Mac you can have both. If the bar slides away in full screen and returns only when the pointer touches the top, open Chrome's *View* menu and tick *Always Show Toolbar in Full Screen*. The tabs and the address bar then stay put. Untick it when you want only the page.
+
+## If you aren't in full screen
+- **Your tabs moved to the side.** Chrome can list tabs down the side of the window, and that list can shrink to a narrow column of icons. Right-click an empty part of it and choose *Show Tabs Horizontally*. There's more in [how to turn vertical tabs on or off](https://simmer.addobari.com/guides/chrome-vertical-tabs/).
+- **The window is a web app.** A site installed as an app opens in its own window, with a title at the top and no tabs. Open the ⋮ menu in that window and choose *Open in Chrome* to move the page to a normal tab.
+- **It's a pop-up window.** Some sites open sign-in pages and players in a small window that never has tabs. Finish there and close it. Your usual window is behind it.
+- **The top of the window is off the screen.** This can happen after you unplug a monitor. On Windows, click the page, then press Windows+↑ to fill the screen, or Windows+Shift+← or → to send the window to your other monitor.
+
+## If only the bookmarks are missing
+
+The bookmarks bar has its own switch. Press Ctrl+Shift+B (⌘+Shift+B on a Mac) to show it, and the same keys to hide it. Your bookmarks aren't deleted when the bar is hidden.
+
+## If nothing brings the bar back
+
+Press Ctrl+N (⌘+N on a Mac) to open a new window. If that one has a tab bar, the trouble is only in the first window. If it doesn't, type chrome://restart in the address bar, if you can reach it with Ctrl+L (⌘+L), and press Enter. Chrome quits and opens again with your windows and tabs, except Incognito ones. Save anything you've typed first.
+
+## Move around without the bar
+
+Full screen is a good way to read, and you don't need the bar to change tabs. Ctrl+Tab goes to the next tab, and Ctrl+1 to 8 (⌘+1 to 8 on a Mac) goes to a tab by its place. The [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) has the rest on one page you can print.
+
+## Where Simmer fits
+
+Simmer can't show or hide Chrome's tab bar. It helps with the fright of seeing forty tabs vanish, because the bar stops being the only record of what you were doing. Simmer reads your open tabs and names the things you're in the middle of. Put one away and its tabs are saved first, then closed, and one click brings every tab of it back.
+
+It saves what you put away, not every tab open at that minute. It's free, with no account, for Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### Why did my tabs disappear from the top of Chrome?
+Most often Chrome is in full screen, which hides the tabs and the address bar. Press F11 on Windows or Linux, or Ctrl+⌘+F on a Mac, to bring them back. The tabs themselves are still open.
+
+### How do I get the address bar back in Chrome?
+Leave full screen: press F11 on Windows or Linux, Ctrl+⌘+F on a Mac, or the full screen key on a Chromebook. If the window is a web app, open its ⋮ menu and choose Open in Chrome.
+
+### How do I stop Chrome hiding tabs in full screen on a Mac?
+Open the View menu in Chrome and tick Always Show Toolbar in Full Screen. The tabs and the address bar then stay on screen.
+
+### Are my tabs gone if the tab bar is missing?
+Usually not. Press Ctrl+Tab: if the page changes to another one you had open, your tabs are all still there and only the bar is hidden.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

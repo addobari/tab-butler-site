@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Chrome tabs disappeared from the top? How to get them back</title>
+    <link href="https://simmer.addobari.com/guides/chrome-tab-bar-missing/"/>
+    <id>https://simmer.addobari.com/guides/chrome-tab-bar-missing/</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>The row of tabs and the address bar have vanished, but the page is still there. Leave full screen, keep the bar showing on a Mac, and what to check if that isn&#x27;t it.</summary>
+  </entry>
   <entry>
     <title>How to turn on vertical tabs in Chrome, or turn them off</title>
     <link href="https://simmer.addobari.com/guides/chrome-vertical-tabs/"/>
