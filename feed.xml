@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>Can Chrome warn you before closing all your tabs?</title>
+    <link href="https://simmer.addobari.com/guides/chrome-warn-before-closing/"/>
+    <id>https://simmer.addobari.com/guides/chrome-warn-before-closing/</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>On a Mac, yes, for one shortcut. On Windows, no. Where the Mac setting is, what it doesn&#x27;t catch, and how to make closing Chrome by accident harmless.</summary>
+  </entry>
   <entry>
     <title>Chrome tabs disappeared from the top? How to get them back</title>
     <link href="https://simmer.addobari.com/guides/chrome-tab-bar-missing/"/>

@@ -2457,6 +2457,67 @@ Usually not. Press Ctrl+Tab: if the page changes to another one you had open, yo
 
 ---
 
+# Can Chrome warn you before closing all your tabs?
+Source: https://simmer.addobari.com/guides/chrome-warn-before-closing/
+
+Updated 30 December 2026
+
+**Short answer.** On a Mac, partly: open the *Chrome* menu and tick *Warn Before Quitting (⌘Q)*, and Chrome quits only if you hold the keys down. On Windows, Chrome has no setting that asks first. What works on both is making an accident harmless: set Settings → *On startup* to *Continue where you left off*, and press Ctrl+Shift+T (⌘+Shift+T on a Mac) to bring back a window you closed.
+
+## Turn on the warning on a Mac
+- **Open the *Chrome* menu.** It's in the menu bar at the top of the screen, next to the Apple logo, not the ⋮ menu in the window.
+- **Tick *Warn Before Quitting (⌘Q)*.** If it already has a tick, it's on.
+- **Try it.** Tap ⌘+Q once. Chrome shows *Hold ⌘Q to Quit* and stays open. To quit on purpose, keep holding the keys, or press them twice quickly.
+
+This is worth having because Q sits so close to W. You mean to close one tab, and the whole browser goes.
+
+## What the Mac warning doesn't catch
+
+It covers one shortcut. These still close things without asking:
+- **Quitting from the menu or the Dock.** Chrome takes that as deliberate.
+- **The red button and ⌘+Shift+W.** Both close the window, however many tabs it holds.
+- **⌘+W on the last tab.** The window closes with it.
+
+## On Windows
+
+The X at the corner of the window, Alt+F4 and Ctrl+Shift+W all close every tab in the window at once, and Chrome has no switch to make it check with you. If a guide tells you to look for one in Chrome's settings, it may be describing another browser.
+
+The box that sometimes asks whether to leave a site comes from the page, not from Chrome counting your tabs. It appears when a form or a document has something unsaved.
+
+Extensions can't fill the gap completely. Chrome tells an extension that a window has closed, but doesn't let it stop the window from closing. The most one can do is have a page ask first, and Chrome shows that question only if you've clicked or typed in the page.
+
+## Make the accident harmless
+
+Since you can't always be asked first, set things up so that the answer doesn't matter.
+- **Have Chrome reopen your tabs.** In ⋮ → *Settings* → *On startup*, choose *Continue where you left off*. If Chrome quits by mistake, open it again and your windows return.
+- **Learn the way back.** Ctrl+Shift+T (⌘+Shift+T on a Mac) reopens the last tab or window you closed, with all its tabs. Press it before you open anything else. If it brings back something different, see [how to reopen a closed window](https://simmer.addobari.com/guides/reopen-closed-window/).
+- **Save a window that matters.** Ctrl+Shift+D (⌘+Shift+D on a Mac) bookmarks every tab in it as one folder, which stays put whatever you close.
+- **Close tabs in a way that's hard to miss with.** Click a tab with the middle mouse button and only that tab closes, so your hand stays away from the X in the corner and from Shift.
+
+Two things don't come back: Incognito windows, and words you'd typed in a page and hadn't sent. The [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) puts the closing keys and the reopening keys on one page you can print.
+
+## Where Simmer fits
+
+Simmer can't warn you before a window closes either, and it doesn't take snapshots of the windows you have open. A window you close by accident is Chrome's to reopen, with the steps above. What Simmer changes is how much an accident can take. It reads your open tabs and names the things you're in the middle of. Put one away and its tabs are saved first, then closed, and one click brings every tab of it back.
+
+With only today's work open, a slip on the keyboard costs you five tabs you can remember, not fifty you can't. Simmer is free, with no account, for Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I make Chrome ask before closing multiple tabs?
+On a Mac, open the Chrome menu and tick Warn Before Quitting (⌘Q). It covers that shortcut only. Chrome on Windows has no setting that asks, so set On startup to Continue where you left off and use Ctrl+Shift+T to undo a mistake.
+
+### How do I stop ⌘Q from quitting Chrome by accident?
+Open the Chrome menu at the top of the screen and tick Warn Before Quitting (⌘Q). A single tap then shows a message and leaves Chrome open. Hold the keys to quit.
+
+### I closed Chrome by accident. How do I get my tabs back?
+Open Chrome again. If your windows don't return by themselves, press Ctrl+Shift+T, or ⌘+Shift+T on a Mac, before you open anything else. Incognito windows can't be reopened.
+
+### Can an extension stop Chrome from closing?
+No. Chrome tells extensions that a window has closed, but doesn't let them stop it. At most, an extension can have a page ask before you leave it, and only if you've clicked or typed in that page.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 

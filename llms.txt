@@ -63,6 +63,7 @@ Key facts:
 - [Chrome tab frozen and won't close? End just that tab](https://simmer.addobari.com/guides/chrome-tab-frozen/): Stop one stuck tab from Chrome's own Task Manager without closing the rest, restart Chrome with your tabs if everything is frozen, and find out why it keeps happening.
 - [How to turn on vertical tabs in Chrome, or turn them off](https://simmer.addobari.com/guides/chrome-vertical-tabs/): Tabs too small to read? Move them to the side of the window so every title shows, make the strip narrower or wider, and put them back on top if it isn't for you.
 - [Chrome tabs disappeared from the top? How to get them back](https://simmer.addobari.com/guides/chrome-tab-bar-missing/): The row of tabs and the address bar have vanished, but the page is still there. Leave full screen, keep the bar showing on a Mac, and what to check if that isn't it.
+- [Can Chrome warn you before closing all your tabs?](https://simmer.addobari.com/guides/chrome-warn-before-closing/): On a Mac, yes, for one shortcut. On Windows, no. Where the Mac setting is, what it doesn't catch, and how to make closing Chrome by accident harmless.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.
