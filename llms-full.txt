@@ -846,7 +846,7 @@ More tabs don't make the choice easier. They make you compare everything with ev
 
 ## Put two side by side
 
-Drag a tab down out of the tab strip and it becomes its own window. On Windows, press the Windows key with ← or → to snap each window to half the screen. On a Mac, hold the pointer over the green button at the top left of a window and choose to tile it to the left or right of the screen. Two products at once is about as many as anyone can really compare.
+Go to one finalist's tab, right-click another's and choose *New split view with current tab*: both pages share the window. If you'd rather have two windows, drag a tab down out of the tab strip and it becomes its own. On Windows, press the Windows key with ← or → to snap each window to half the screen. On a Mac, hold the pointer over the green button at the top left of a window and choose to tile it to the left or right of the screen. Two products at once is about as many as anyone can really compare.
 
 Inside one window, Ctrl+1 to Ctrl+8 (⌘+1 to ⌘+8 on a Mac) jump to the first eight tabs, and Ctrl+9 to the last, so you can flick between finalists without hunting. The rest are on the [Chrome tab shortcuts](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) sheet.
 
@@ -865,7 +865,7 @@ To be plain about it: Simmer keeps tabs, not prices. It doesn't watch for price 
 Decide the two or three things that matter before you search, close anything that fails one of them, keep one tab per product, and cut to three finalists in one tab group.
 
 ### How do I see two tabs side by side in Chrome?
-Drag one tab out of the tab strip so it becomes its own window. On Windows, snap each window to half the screen with the Windows key and an arrow key. On a Mac, hold the pointer over the green button and tile the window left or right.
+Go to one tab, right-click the other and choose New split view with current tab. Or drag one tab out of the tab strip so it becomes its own window. On Windows, snap each window to half the screen with the Windows key and an arrow key. On a Mac, hold the pointer over the green button and tile the window left or right.
 
 ### How do I save product tabs until I'm ready to buy?
 Put the finalists in their own window and press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark them all into one folder, then close the window. Note the prices and the date, since prices change.
@@ -2514,6 +2514,67 @@ Open Chrome again. If your windows don't return by themselves, press Ctrl+Shift+
 
 ### Can an extension stop Chrome from closing?
 No. Chrome tells extensions that a window has closed, but doesn't let them stop it. At most, an extension can have a page ask before you leave it, and only if you've clicked or typed in that page.
+
+
+---
+
+# How many tabs do I have open in Chrome? Count them
+Source: https://simmer.addobari.com/guides/count-open-tabs/
+
+Updated 31 December 2026
+
+**Short answer.** Chrome on a computer has no tab counter, but one of its menus gives the number away. Press Ctrl+N (⌘+N on a Mac) to open a new window, right-click its tab and point to *Move tab to another window*. Each of your other windows is listed as a page title "and 41 other tabs". Add one for the page that's named, and you have that window's count: 42.
+
+## Count every window at once
+- **Open a new window.** Press Ctrl+N (⌘+N on a Mac). The menu lists only your other windows, so counting from an empty one means none of yours is left out.
+- **Right-click the new window's tab** and point to *Move tab to another window*. Don't click a window in the list, or the empty tab moves there.
+- **Read the list.** A line such as "Flights to Osaka and 17 other tabs" is a window with 18 tabs. A line with only a page title is a window with one.
+- **Add them up,** then close the empty window.
+
+If you've given a window a name, the menu shows the name and no number. Use the next way for that one.
+
+## Count one window, and save it as you go
+- **Bookmark the whole window.** Press Ctrl+Shift+D (⌘+Shift+D on a Mac) and save the folder in the bookmarks bar.
+- **Right-click the folder.** The first line of the menu reads *Open all (42)*. That's how many tabs were in the window. Read it, and don't click it.
+- **Keep the folder or delete it.** If you keep it, every page in that window is saved, whatever happens to the tabs.
+
+If you can't see the bookmarks bar, Ctrl+Shift+B (⌘+Shift+B on a Mac) shows it. The [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) has all of these keys on one page.
+
+## On a phone
+
+Chrome on a phone does show it: the number is in the small square you tap to see your tabs. On Android, once you pass 99 tabs the number gives up and becomes a **:D**.
+
+## What the count leaves out
+- **Other Chrome profiles.** Work and home profiles each have their own windows. Count once in each.
+- **Incognito windows.** They're separate too, and aren't in a normal window's list.
+- **Tabs on your other devices.** Those are in History, under *Tabs from other devices*, if you're signed in on both.
+
+## How many is too many?
+
+There's no number at which Chrome tells you to stop. What gives out is the computer's memory, and that depends on the pages: a few video or design sites can weigh more than thirty articles. [What your tabs cost in memory](https://simmer.addobari.com/guides/chrome-memory-tabs/) shows how to see which ones are heavy.
+
+Two better signs than the number: you can't read the titles any more, or you open a page again because finding the first copy takes longer. If that's you, start with the [duplicates](https://simmer.addobari.com/guides/close-duplicate-tabs/), which cost nothing to close.
+
+Then ask a different question of what's left. Not how many tabs, but how many things? Forty-two tabs are often five or six: a trip, a report, a present, something you meant to read. That's a list you can hold in your head, and you can decide about each thing once instead of about each tab.
+
+## Where Simmer fits
+
+That second count is the one Simmer does. Its side panel opens with a line such as "3 things on the stove", and under it, "12 tabs, sorted by what they're for. 5 more tabs stay open." It counts across your windows, names each thing and shows how many tabs it holds. Put one away and its tabs are saved first, then closed, and one click brings every tab of it back.
+
+If all you want is a number on the toolbar, a small tab counter extension does that, and Simmer isn't one. Simmer is free, with no account, for Chrome on a computer only. Nothing happens before you press Start, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I see how many tabs I have open in Chrome?
+Open a new window, right-click its tab and point to Move tab to another window. Each other window is listed with a page title and the number of other tabs in it. Add one to each number to include the page that's named.
+
+### Does Chrome have a tab counter?
+Not on a computer: no number is shown next to the tabs. On a phone, Chrome shows the count in the square button that opens your tabs.
+
+### How do I count the tabs in one Chrome window?
+Press Ctrl+Shift+D (⌘+Shift+D on a Mac) to bookmark the window's tabs as a folder in the bookmarks bar. Right-click the folder, and the menu says Open all, with the number of tabs in brackets.
+
+### Why does Chrome show :D instead of a number of tabs?
+You have more than 99 tabs open in Chrome on your Android phone. The button has no room for three digits, so it shows a smile. Close some tabs and the number returns.
 
 
 ---
