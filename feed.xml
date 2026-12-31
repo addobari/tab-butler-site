@@ -5,8 +5,16 @@
   <link href="https://simmer.addobari.com/feed.xml" rel="self"/>
   <link href="https://simmer.addobari.com/guides/"/>
   <id>https://simmer.addobari.com/guides/</id>
-  <updated>2026-12-31T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Simmer</name></author>
+  <entry>
+    <title>How to open links in a new tab in Chrome and keep your page</title>
+    <link href="https://simmer.addobari.com/guides/open-links-in-new-tab/"/>
+    <id>https://simmer.addobari.com/guides/open-links-in-new-tab/</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>Open a link behind the page you&#x27;re reading, or jump straight to it, with one key or the mouse. Plus how to get back to a page you clicked away from.</summary>
+  </entry>
   <entry>
     <title>How many tabs do I have open in Chrome? Count them</title>
     <link href="https://simmer.addobari.com/guides/count-open-tabs/"/>

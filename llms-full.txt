@@ -2579,6 +2579,76 @@ You have more than 99 tabs open in Chrome on your Android phone. The button has 
 
 ---
 
+# How to open links in a new tab in Chrome and keep your page
+Source: https://simmer.addobari.com/guides/open-links-in-new-tab/
+
+Updated 1 January 2027
+
+**Short answer.** Hold Ctrl (⌘ on a Mac) and click the link, or click it with the middle mouse button. It opens in a new tab behind the page you're on, and you stay where you are. Add Shift to go straight to the new tab instead. Chrome has no setting that does this for every link, so it's worth learning the key.
+
+## Every way to open a link
+| To open a link | Windows, Linux, ChromeOS | Mac |
+| --- | --- | --- |
+| In a new tab, and stay here | Ctrl+click | ⌘+click |
+| In a new tab, and go to it | Ctrl+Shift+click | ⌘+Shift+click |
+| In a new window | Shift+click | Shift+click |
+
+With a mouse, a click of the wheel does the same as Ctrl+click. You can also drag a link up to an empty part of the tab strip, which opens it there and takes you to it. If you forget all of this, right-click the link and choose *Open link in new tab*.
+
+The same keys work on a bookmark, so a click on your bookmarks bar doesn't have to replace the page you're reading.
+
+## Open several links from one page
+- **Go down the page once.** Ctrl+click (⌘+click on a Mac) each link you want. They load behind the page while you carry on choosing.
+- **Then read them in order.** Ctrl+Tab goes to the next tab. The new ones are beside the page they came from.
+- **Close each one as you finish.** Press Ctrl+W (⌘+W on a Mac).
+
+If the links are in an email or a document rather than on a page, paste the whole text into [Open many links at once](https://simmer.addobari.com/tools/open-links/). It picks out the links and opens them ten at a time.
+
+## You clicked, and your page is gone
+
+The link opened in the same tab, so your page is one step back. Press Alt+← (⌘+[ on a Mac), or click the Back arrow. If you've followed several links since, click and hold the Back arrow to see the pages this tab has been through, and pick yours.
+
+Words you'd typed into a form may not return with the page. When you're halfway through writing something, that's the moment to hold Ctrl.
+
+If you closed the tab as well, Ctrl+Shift+T (⌘+Shift+T on a Mac) brings it back.
+
+## Can Chrome always open links in a new tab?
+
+No. An ordinary click does what the page asks for: some sites open links in the same tab, others in a new one, and Chrome has no switch to change that. There are extensions that do it. Before you add one, look at what it asks to read, since it has to act on the pages you visit.
+
+Search results are a separate case. Google Search has its own option to open results in a new window, kept in Google's search settings, not in Chrome's. If results have started opening somewhere you don't expect, look there first.
+
+## If links open in a new window instead
+- **You're holding Shift alone.** That asks for a window. For a tab, it's Ctrl or ⌘.
+- **The site asked for a window.** Sign-in boxes and players often do. Finish there and close it.
+- **You want it back in your window.** If the new window has a tab at the top, drag that tab into the window you came from. There's more in [how to move tabs between windows](https://simmer.addobari.com/guides/move-tabs-between-windows/).
+
+## The catch
+
+Opening a link behind the page takes no effort, and that's how one search becomes twenty tabs. Each was worth a click, and an hour later the titles don't say what they were for. Two habits help: open only what you'll read in this sitting, and close the page the links came from once you have what you need from it.
+
+## Where Simmer fits
+
+Which page a link came from says a lot about why you opened it. Simmer uses that. After you press Start, it notes which tab opened which, along with your tab groups and titles, to work out which tabs belong to the same thing. Six reviews opened from one search for a camera can be one line on your list, not six tabs to work out.
+
+Put that thing away and its tabs are saved first, then closed, and one click brings every tab of it back. Simmer doesn't change how links open. It's free, with no account, for Chrome on a computer only, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I open a link in a new tab without leaving the page?
+Hold Ctrl and click the link, or ⌘ and click on a Mac. Clicking with the middle mouse button does the same. The link opens in a tab behind the page you're on.
+
+### How do I open a link in a new tab and switch to it right away?
+Hold Ctrl and Shift and click the link, or ⌘ and Shift on a Mac. You can also drag the link to an empty part of the tab strip.
+
+### Can I make Chrome always open links in a new tab?
+Not with a Chrome setting. An ordinary click does what the page asks for. Use Ctrl+click, or ⌘+click on a Mac, or an extension made for it.
+
+### Why do links open in a new window instead of a new tab?
+Shift+click opens a window, so check that you're holding Ctrl or ⌘ instead. Some sites also ask for a separate window, most often for signing in.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
