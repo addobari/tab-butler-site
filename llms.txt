@@ -66,6 +66,7 @@ Key facts:
 - [Can Chrome warn you before closing all your tabs?](https://simmer.addobari.com/guides/chrome-warn-before-closing/): On a Mac, yes, for one shortcut. On Windows, no. Where the Mac setting is, what it doesn't catch, and how to make closing Chrome by accident harmless.
 - [How many tabs do I have open in Chrome? Count them](https://simmer.addobari.com/guides/count-open-tabs/): Chrome on a computer doesn't show a tab count. Two ways to get the number without an extension, for every window at once or just one, and where it is on a phone.
 - [How to open links in a new tab in Chrome and keep your page](https://simmer.addobari.com/guides/open-links-in-new-tab/): Open a link behind the page you're reading, or jump straight to it, with one key or the mouse. Plus how to get back to a page you clicked away from.
+- [How to select multiple tabs in Chrome at once](https://simmer.addobari.com/guides/select-multiple-tabs/): Pick tabs one by one or a whole run of them, close, group, pin or move them in one go, bookmark only the ones you picked, and let go of the selection.
 
 ## Free tools (run in the page, nothing sent anywhere, no sign-up)
 - [Open a list of links in tabs, all at once](https://simmer.addobari.com/tools/open-links/): Paste links, or any text with links in it, and open them all in new tabs. Duplicates and tracking tags are taken out first. Nothing leaves your browser.

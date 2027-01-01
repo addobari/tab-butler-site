@@ -2649,6 +2649,73 @@ Shift+click opens a window, so check that you're holding Ctrl or ⌘ instead. So
 
 ---
 
+# How to select multiple tabs in Chrome at once
+Source: https://simmer.addobari.com/guides/select-multiple-tabs/
+
+Updated 2 January 2027
+
+**Short answer.** Hold Ctrl (⌘ on a Mac) and click each tab you want. For a run of tabs side by side, click the first, then hold Shift and click the last. Now right-click any of the selected tabs, and what you choose, such as Close, Pin or Add tabs to group, happens to all of them.
+
+## Three ways to select
+| To select | Windows, Linux, ChromeOS | Mac |
+| --- | --- | --- |
+| Tabs here and there | Ctrl+click each one | ⌘+click each one |
+| A run of tabs | Click the first, Shift+click the last | Click the first, Shift+click the last |
+| Another run, keeping what's selected | Ctrl+click its first tab, Ctrl+Shift+click its last | ⌘+click its first tab, ⌘+Shift+click its last |
+
+The tab you're on is always part of the selection, so start from one you want. On a Mac, use ⌘ and not Ctrl: there, Ctrl+click is a right-click and opens the menu.
+
+The page in front of you changes as you click, because Chrome shows the last tab you picked. Nothing is lost by that.
+
+## Select every tab in the window
+
+Click the first tab, then Shift+click the last one. Chrome has no key for this: Ctrl+A selects what's on the page, not the tabs. If you wanted them all so you could save them, you don't need to select anything. Ctrl+Shift+D (⌘+Shift+D on a Mac) bookmarks the whole window.
+
+## What you can do with them
+- **Close them.** Press Ctrl+W (⌘+W on a Mac). Every selected tab closes, not only the one you can see.
+- **Close everything else.** Right-click a selected tab and choose *Close other tabs*. The ones you picked stay, and so do pinned tabs.
+- **Group them.** Choose *Add tabs to new group*, or *Add tabs to group* if you already have a group open.
+- **Move them.** Drag one and the rest come along, or choose *Move tabs to another window*. [How to move tabs between windows](https://simmer.addobari.com/guides/move-tabs-between-windows/) has the details.
+- **Pin, reload or mute them.** The same menu does each of these to the whole selection.
+
+Right-click one of the *selected* tabs. If you right-click a tab outside the selection, the menu is about that tab alone.
+
+## Bookmark only the tabs you picked
+
+Ctrl+D saves only the page you're looking at, however many tabs are selected, and Ctrl+Shift+D saves the whole window. To save the ones in between, give them a window first:
+- **Select the tabs** with Ctrl+click (⌘+click on a Mac).
+- **Move them out.** Right-click one, point to *Move tabs to another window* and choose *New window*. With only one window open, the menu may say *Move tabs to new window* instead.
+- **Save that window.** Press Ctrl+Shift+D (⌘+Shift+D on a Mac) and name the folder after what the tabs are for.
+- **Close it.** To open the set again, right-click the folder and choose *Open all*.
+
+## Let go of the selection
+
+Click any tab without holding a key, and only that tab is selected. To take one tab out and keep the others, Ctrl+click it (⌘+click on a Mac) again.
+
+Do this before you press Ctrl+W out of habit. A forgotten selection is how five tabs close when you meant one. If that happens, Ctrl+Shift+T (⌘+Shift+T on a Mac) brings them back; press it again if some are still missing. The [Chrome tab shortcuts sheet](https://simmer.addobari.com/tools/chrome-tab-shortcuts/) has these keys on one page.
+
+## Where Simmer fits
+
+Selecting tabs is quick when you know which ones belong together. With forty open, that's the slow part: reading titles to find the six about the same trip. Simmer does that part. After you press Start, it lists the things you're in the middle of, each with its tabs, wherever they sit in the window.
+
+Put one away and its tabs are saved first, then closed, and one click brings every tab of it back. If a tab is under the wrong thing, move it, and Simmer remembers. It's free, with no account, for Chrome on a computer only, and everything it does is listed under Recently with Undo.
+
+## Questions
+### How do I select multiple tabs in Chrome?
+Hold Ctrl and click each tab, or ⌘ and click on a Mac. For tabs side by side, click the first, then hold Shift and click the last.
+
+### How do I close multiple tabs at once in Chrome?
+Select them with Ctrl+click, or ⌘+click on a Mac, then press Ctrl+W, or ⌘+W. Every selected tab closes. To undo it, press Ctrl+Shift+T, or ⌘+Shift+T, until they're all back.
+
+### How do I bookmark only the selected tabs in Chrome?
+Right-click one of them and move them to a new window, then press Ctrl+Shift+D, or ⌘+Shift+D on a Mac, to save that window as one folder. Ctrl+D saves only the page you're looking at.
+
+### How do I unselect tabs in Chrome?
+Click any tab without holding a key. To take one tab out of the selection and keep the rest, Ctrl+click it, or ⌘+click on a Mac.
+
+
+---
+
 # Open a list of links in tabs, all at once
 Source: https://simmer.addobari.com/tools/open-links/
 
